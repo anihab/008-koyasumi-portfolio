@@ -1,8 +1,0 @@
-### Note: This file is not used by Netlify CMS
-# The CMS reads its configuration from `/admin/config.yml` which is generated
-# from the repository file at `static/admin/config.yml`.
-#
-# Keeping this placeholder to avoid confusion. Make changes in:
-#   static/admin/config.yml
-
-placeholder: true
