@@ -1,0 +1,39 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "static/uploads"
+public_folder: "/uploads"
+
+site_url: "https://www.yourdomain.tld"
+logo_url: "/images/icon.png"
+display_url: "https://www.yourdomain.tld"
+
+locale: 'en'
+
+collections:
+  - name: "illustrations"
+    label: "Illustrations"
+    folder: "content/illustrations"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Alt Text", name: "alt", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+publish_mode: editorial_workflow
+
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
+show_preview_links: true
+
+editor:
+  preview: false
+
+access_control:
+  login: true
