@@ -43,7 +43,7 @@ collections:
         file: "content/settings/gallery-order.md"
         fields:
           - { label: "Title", name: "title", widget: "string", default: "Gallery Order" }
-          - label: "Order (by image)"
+          - label: "Order"
             name: "orderImages"
             widget: "list"
             hint: "Drag to reorder. Each item is an illustration image; the preview shows thumbnails."
@@ -54,18 +54,6 @@ collections:
               collection: "illustrations"
               search_fields: ["title"]
               value_field: "image"
-              display_fields: ["title"]
-          - label: "Order (by slug)"
-            name: "orderSlugs"
-            widget: "list"
-            hint: "Drag to reorder. Each item references an illustration."
-            field:
-              label: "Illustration"
-              name: "illustration"
-              widget: "relation"
-              collection: "illustrations"
-              search_fields: ["title"]
-              value_field: "{{slug}}"
               display_fields: ["title"]
 
 editor:

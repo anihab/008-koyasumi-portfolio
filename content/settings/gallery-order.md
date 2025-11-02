@@ -1,18 +1,18 @@
 ---
 title: Gallery Order
-orderSlugs:
-  - 2022candidofaffection
-  - 2022burningpassion
-  - "2022"
-  - 2022doongie
-  - 2022floweringofyouth
-  - 2022foreigner
-  - 2022grocerystalk
-  - 2022jenga
-  - 2022luciddream
-  - 2022morningswithyou
-  - 2022noraebang
-  - 2022slowdancing
-  - 2023allnightchan
-  - 2023chisel-19-final
+orderImages:
+  - "/images/illustrations/2022candidofaffection.png"
+  - "/images/illustrations/2022burningpassion.png"
+  - "/images/illustrations/2022.jpg"
+  - "/images/illustrations/2022doongie.JPG"
+  - "/images/illustrations/2022floweringofyouth.jpg"
+  - "/images/illustrations/2022foreigner.JPG"
+  - "/images/illustrations/2022grocerystalk.jpg"
+  - "/images/illustrations/2022jenga.JPG"
+  - "/images/illustrations/2022luciddream.JPG"
+  - "/images/illustrations/2022morningswithyou.JPG"
+  - "/images/illustrations/2022noraebang.JPG"
+  - "/images/illustrations/2022slowdancing.JPG"
+  - "/images/illustrations/2023allnightchan.JPG"
+  - "/images/illustrations/2023chisel_19_final.jpg"
 ---
