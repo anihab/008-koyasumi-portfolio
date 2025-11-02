@@ -42,7 +42,7 @@ collections:
         fields:
           - { label: "Title", name: "title", widget: "string", default: "Gallery Order" }
           - label: "Order"
-            name: "order"
+            name: "orderSlugs"
             widget: "list"
             hint: "Drag to reorder. Each item references an illustration."
             field:

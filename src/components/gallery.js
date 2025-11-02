@@ -39,7 +39,7 @@ const Gallery = () => {
 					filter: { fileAbsolutePath: { regex: "/content/settings/gallery-order.md/" } }
 				) {
 					nodes {
-						frontmatter { order }
+						frontmatter { orderSlugs }
 					}
 				}
 			}
@@ -51,7 +51,7 @@ const Gallery = () => {
 			let entries = allMd;
 
 			// apply optional drag-and-drop order from settings if present
-			const settingsOrder = data?.galleryOrder?.nodes?.[0]?.frontmatter?.order || [];
+			const settingsOrder = data?.galleryOrder?.nodes?.[0]?.frontmatter?.orderSlugs || [];
 			if (Array.isArray(settingsOrder) && settingsOrder.length > 0) {
 				const indexBySlug = new Map(settingsOrder.map((slug, i) => [String(slug), i]));
 				entries = [...entries].sort((a, b) => {
