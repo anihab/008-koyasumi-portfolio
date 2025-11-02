@@ -1,39 +1,8 @@
-backend:
-  name: git-gateway
-  branch: main
+### Note: This file is not used by Netlify CMS
+# The CMS reads its configuration from `/admin/config.yml` which is generated
+# from the repository file at `static/admin/config.yml`.
+#
+# Keeping this placeholder to avoid confusion. Make changes in:
+#   static/admin/config.yml
 
-media_folder: "static/uploads"
-public_folder: "/uploads"
-
-site_url: "https://www.yourdomain.tld"
-logo_url: "/images/icon.png"
-display_url: "https://www.yourdomain.tld"
-
-locale: 'en'
-
-collections:
-  - name: "illustrations"
-    label: "Illustrations"
-    folder: "content/illustrations"
-    create: true
-    slug: "{{slug}}"
-    fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Image", name: "image", widget: "image" }
-      - { label: "Alt Text", name: "alt", widget: "string", required: false }
-      - { label: "Description", name: "description", widget: "text", required: false }
-
-publish_mode: editorial_workflow
-
-slug:
-  encoding: "ascii"
-  clean_accents: true
-  sanitize_replacement: "-"
-
-show_preview_links: true
-
-editor:
-  preview: false
-
-access_control:
-  login: true
+placeholder: true

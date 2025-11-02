@@ -6,6 +6,15 @@ backend:
 media_folder: "src/images/illustrations"
 public_folder: "/images/illustrations"
 
+publish_mode: editorial_workflow
+show_preview_links: true
+locale: "en"
+
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
 collections:
   - name: "illustrations"
     label: "Illustrations"
@@ -15,5 +24,8 @@ collections:
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }
-      - { label: "Alt Text", name: "alt", widget: "string" }
-      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Alt Text", name: "alt", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+editor:
+  preview: false

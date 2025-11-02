@@ -6,7 +6,7 @@ module.exports = {
     title: `Koyasumi Portfolio`,
     description: 'Koyasumi personal artist portfolio website.',
     author: 'Koyasumi',
-    siteUrl: `https://www.yourdomain.tld`,
+    siteUrl: `https://koyasumi.art`,
   },
   plugins: [
     `gatsby-plugin-image`,

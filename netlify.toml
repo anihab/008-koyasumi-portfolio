@@ -8,6 +8,11 @@
 
 # Redirect everything to index for client-side routing (safe fallback)
 [[redirects]]
+  from = "/admin/*"
+  to = "/admin/index.html"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
@@ -15,3 +20,10 @@
 # Optional: set environment for production builds
 [context.production.environment]
   NODE_ENV = "production"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Pragma = "no-cache"
+    Expires = "0"
