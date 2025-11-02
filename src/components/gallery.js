@@ -6,7 +6,9 @@ import { GatsbyImage, getImage } from "gatsby-plugin-image";
 const Gallery = () => {
 		const data = useStaticQuery(graphql`
 			query GalleryImagesWithMeta {
-				allFile(filter: { extension: { regex: "/(jpg|jpeg|png|gif|webp)/" }, relativeDirectory: { regex: "/illustrations/" } }) {
+				allFile(
+					filter: { extension: { regex: "/(jpg|jpeg|png|gif|webp)/" }, relativeDirectory: { regex: "/illustrations/" } }
+				) {
 					nodes {
 						id
 						name
@@ -17,24 +19,51 @@ const Gallery = () => {
 						}
 					}
 				}
-						allMarkdownRemark {
-							nodes {
-								id
-								fileAbsolutePath
-								frontmatter {
-									title
-									image
-									alt
-									description
-								}
-							}
+				allMarkdownRemark(
+					filter: { fileAbsolutePath: { regex: "/content/illustrations/" } }
+					sort: { fields: [frontmatter___order, frontmatter___title], order: [ASC, ASC] }
+				) {
+					nodes {
+						id
+						fileAbsolutePath
+						frontmatter {
+							title
+							image
+							alt
+							description
+							order
 						}
+					}
+				}
+				galleryOrder: allMarkdownRemark(
+					filter: { fileAbsolutePath: { regex: "/content/settings/gallery-order.md/" } }
+				) {
+					nodes {
+						frontmatter { order }
+					}
+				}
 			}
 		`);
 
 		const files = data?.allFile?.nodes || [];
 			const allMd = data?.allMarkdownRemark?.nodes || [];
-			const entries = allMd.filter((n) => (n.fileAbsolutePath || "").includes("/content/illustrations/"));
+			// already filtered and sorted from the GraphQL query (numeric order, then title)
+			let entries = allMd;
+
+			// apply optional drag-and-drop order from settings if present
+			const settingsOrder = data?.galleryOrder?.nodes?.[0]?.frontmatter?.order || [];
+			if (Array.isArray(settingsOrder) && settingsOrder.length > 0) {
+				const indexBySlug = new Map(settingsOrder.map((slug, i) => [String(slug), i]));
+				entries = [...entries].sort((a, b) => {
+					const aSlug = (a.fileAbsolutePath || "").split("/").pop().replace(/\.(md|mdx)$/i, "");
+					const bSlug = (b.fileAbsolutePath || "").split("/").pop().replace(/\.(md|mdx)$/i, "");
+					const ai = indexBySlug.has(aSlug) ? indexBySlug.get(aSlug) : Number.POSITIVE_INFINITY;
+					const bi = indexBySlug.has(bSlug) ? indexBySlug.get(bSlug) : Number.POSITIVE_INFINITY;
+					if (ai !== bi) return ai - bi;
+					// fallback: maintain original (numeric/title) ordering
+					return 0;
+				});
+			}
 
 		// build lookup by filename for fast matching
 		const fileByName = {};

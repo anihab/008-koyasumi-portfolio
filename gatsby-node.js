@@ -13,6 +13,7 @@ exports.createSchemaCustomization = ({ actions }) => {
       image: String
       alt: String
       description: String
+      order: Int
     }
   `;
   createTypes(typeDefs);
