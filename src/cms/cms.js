@@ -1,7 +1,7 @@
 import CMS from 'netlify-cms-app';
 import React from 'react';
 
-// Optional: Visual preview for the Gallery Order file to help editors see thumbnails
+// Visual Drag-and-Drop Order Preview for Gallery Order Settings
 const GalleryOrderPreview = ({ entry, getAsset }) => {
 	const data = entry.getIn(['data']).toJS();
 	const images = Array.isArray(data.orderImages) ? data.orderImages : [];
@@ -16,7 +16,6 @@ const GalleryOrderPreview = ({ entry, getAsset }) => {
 						const src = getAsset(img);
 						return (
 							<figure key={`${img}-${i}`} style={{ margin: 0 }}>
-								{/* getAsset can return an object or string depending on backend */}
 								<img src={String(src)} alt={img} style={{ width: '100%', borderRadius: 8, display: 'block' }} />
 								<figcaption style={{ fontSize: 12, marginTop: 6, opacity: 0.8 }}>#{i + 1}</figcaption>
 							</figure>
@@ -28,8 +27,6 @@ const GalleryOrderPreview = ({ entry, getAsset }) => {
 	);
 };
 
-// Register preview only for the file-based template name
 CMS.registerPreviewTemplate('gallery_order', GalleryOrderPreview);
 
-// Initialize the CMS
 CMS.init();

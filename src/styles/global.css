@@ -204,17 +204,21 @@ nav a:hover {
 }
 
 .grid {
-    columns: 4 300px;
-    column-gap: 1rem;
     padding: 1rem;
+    width: 100%;
+}
+
+/* Masonry layout - JS positions items */
+.grid.masonry {
+    position: relative;
+    /* height set dynamically by JS */
 }
 
 .item {
-    break-inside: avoid;
-    margin-bottom: 1rem;
     position: relative;
     cursor: pointer;
-    transition: transform 0.2s ease;
+    transition: transform 0.2s ease, left 0.3s ease, top 0.3s ease;
+    /* width, left, top set dynamically by JS */
 }
 
 .item img {
@@ -347,10 +351,8 @@ nav a:hover {
 
 /* ========== MOBILE ========== */
 @media (max-width: 768px) {
-    .grid {
-        columns: 2 150px;
-    }
-
+    /* Mobile already handled by JS masonry (automatically goes to 2 columns) */
+    
     .lightbox-content {
         flex-direction: column;
         gap: 1rem;

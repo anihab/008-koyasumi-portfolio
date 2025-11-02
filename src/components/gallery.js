@@ -141,15 +141,80 @@ const Gallery = () => {
 		};
 	}, [prev, next]);
 
+	const gridRef = useRef(null);
+	const itemRefs = useRef([]);
+
+	// Masonry layout effect - distributes items across columns to balance heights
+	useEffect(() => {
+		if (!gridRef.current || images.length === 0) return;
+
+		const layoutMasonry = () => {
+			const grid = gridRef.current;
+			const items = itemRefs.current.filter(Boolean);
+			if (items.length === 0) return;
+
+			// Determine number of columns based on viewport width
+			const gridWidth = grid.offsetWidth;
+			const minColWidth = 300;
+			const gap = 16; // 1rem in pixels
+			const numCols = Math.max(1, Math.min(4, Math.floor((gridWidth + gap) / (minColWidth + gap))));
+
+			// Initialize column heights
+			const colHeights = Array(numCols).fill(0);
+			const colWidth = (gridWidth - gap * (numCols - 1)) / numCols;
+
+			// Place each item in the shortest column (masonry algorithm)
+			items.forEach((item, idx) => {
+				if (!item) return;
+
+				// Find shortest column
+				const shortestCol = colHeights.indexOf(Math.min(...colHeights));
+
+				// Position item
+				const left = shortestCol * (colWidth + gap);
+				const top = colHeights[shortestCol];
+
+				item.style.position = 'absolute';
+				item.style.left = `${left}px`;
+				item.style.top = `${top}px`;
+				item.style.width = `${colWidth}px`;
+
+				// Update column height (use actual rendered height)
+				const itemHeight = item.offsetHeight;
+				colHeights[shortestCol] += itemHeight + gap;
+			});
+
+			// Set container height to tallest column
+			const maxHeight = Math.max(...colHeights);
+			grid.style.height = `${maxHeight}px`;
+		};
+
+		// Initial layout
+		layoutMasonry();
+
+		// Re-layout on window resize
+		const handleResize = () => layoutMasonry();
+		window.addEventListener('resize', handleResize);
+
+		// Re-layout when images load (for cases where GatsbyImage loads async)
+		const timer = setTimeout(layoutMasonry, 100);
+
+		return () => {
+			window.removeEventListener('resize', handleResize);
+			clearTimeout(timer);
+		};
+	}, [images]);
+
 	if (!images || images.length === 0) return null;
 
 	return (
 		<>
 			<div id="gallery" className="gallery">
-				<div className="grid">
+				<div className="grid masonry" ref={gridRef}>
 					{images.map((img, i) => (
 						<div
 							key={img.id}
+							ref={(el) => (itemRefs.current[i] = el)}
 							className="item"
 							role="button"
 							tabIndex={0}
