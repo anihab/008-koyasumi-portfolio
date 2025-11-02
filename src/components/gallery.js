@@ -39,7 +39,7 @@ const Gallery = () => {
 					filter: { fileAbsolutePath: { regex: "/content/settings/gallery-order.md/" } }
 				) {
 					nodes {
-						frontmatter { orderSlugs }
+						frontmatter { orderSlugs orderImages }
 					}
 				}
 			}
@@ -51,9 +51,22 @@ const Gallery = () => {
 			let entries = allMd;
 
 			// apply optional drag-and-drop order from settings if present
-			const settingsOrder = data?.galleryOrder?.nodes?.[0]?.frontmatter?.orderSlugs || [];
-			if (Array.isArray(settingsOrder) && settingsOrder.length > 0) {
-				const indexBySlug = new Map(settingsOrder.map((slug, i) => [String(slug), i]));
+			const settingsOrderImages = data?.galleryOrder?.nodes?.[0]?.frontmatter?.orderImages || [];
+			const settingsOrderSlugs = data?.galleryOrder?.nodes?.[0]?.frontmatter?.orderSlugs || [];
+			if (Array.isArray(settingsOrderImages) && settingsOrderImages.length > 0) {
+				const indexByBase = new Map(
+					settingsOrderImages.map((imgPath, i) => [String(imgPath).split("/").pop(), i])
+				);
+				entries = [...entries].sort((a, b) => {
+					const aImg = (a.frontmatter?.image || "").split("/").pop();
+					const bImg = (b.frontmatter?.image || "").split("/").pop();
+					const ai = indexByBase.has(aImg) ? indexByBase.get(aImg) : Number.POSITIVE_INFINITY;
+					const bi = indexByBase.has(bImg) ? indexByBase.get(bImg) : Number.POSITIVE_INFINITY;
+					if (ai !== bi) return ai - bi;
+					return 0;
+				});
+			} else if (Array.isArray(settingsOrderSlugs) && settingsOrderSlugs.length > 0) {
+				const indexBySlug = new Map(settingsOrderSlugs.map((slug, i) => [String(slug), i]));
 				entries = [...entries].sort((a, b) => {
 					const aSlug = (a.fileAbsolutePath || "").split("/").pop().replace(/\.(md|mdx)$/i, "");
 					const bSlug = (b.fileAbsolutePath || "").split("/").pop().replace(/\.(md|mdx)$/i, "");
