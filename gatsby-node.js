@@ -14,6 +14,8 @@ exports.createSchemaCustomization = ({ actions }) => {
       alt: String
       description: String
       order: Int
+      orderSlugs: [String]
+      orderImages: [String]
     }
   `;
   createTypes(typeDefs);
