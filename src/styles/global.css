@@ -144,7 +144,7 @@ nav a:hover {
 
 /* ========== MOBILE ========== */
 @media (max-width: 768px) {
-  /* transform the `nav` element into a full-screen mobile menu when open. */
+  /* transform nav into a full-screen mobile menu when open. */
   nav {
     display: none; /* hide on small screens */
     flex-direction: column;
@@ -208,17 +208,14 @@ nav a:hover {
     width: 100%;
 }
 
-/* Masonry layout - JS positions items */
 .grid.masonry {
     position: relative;
-    /* height set dynamically by JS */
 }
 
 .item {
     position: relative;
     cursor: pointer;
     transition: transform 0.2s ease, left 0.3s ease, top 0.3s ease;
-    /* width, left, top set dynamically by JS */
 }
 
 .item img {
@@ -267,7 +264,6 @@ nav a:hover {
   opacity: 1;
 }
 
-/* container for image + info */
 .lightbox-content {
   position: relative;
   display: flex;
@@ -275,10 +271,9 @@ nav a:hover {
   max-width: min(1200px, 95%);
   max-height: 90vh;
   align-items: center;
-  z-index: 1000; /* below controls */
+  z-index: 1000;
 }
 
-/* image */
 .lightbox img {
   max-height: 80vh;
   max-width: 70vw;
@@ -288,7 +283,6 @@ nav a:hover {
   transition: transform .30s ease;
 }
 
-/* info panel */
 .lightbox-info {
   max-width: 420px;
   border-radius: 8px;
@@ -297,9 +291,8 @@ nav a:hover {
   z-index: 1000;
 }
 
-/* nav buttons (prev/next) */
 .lightbox-nav {
-  position: fixed;             /* fixed so guaranteed above content */
+  position: fixed;
   top: 50%;
   transform: translateY(-50%);
   width: 56px;
@@ -318,14 +311,11 @@ nav a:hover {
   padding: 0;
 }
 
-/* easily visible on small screens */
 .lightbox-nav:hover { transform: translateY(-50%) scale(1.06); }
 
-/* positions */
 .lightbox-nav.prev { left: 1rem; }
 .lightbox-nav.next { right: 1rem; }
 
-/* close button */
 .lightbox-close {
   position: fixed;
   top: 18px;
@@ -351,8 +341,6 @@ nav a:hover {
 
 /* ========== MOBILE ========== */
 @media (max-width: 768px) {
-    /* Mobile already handled by JS masonry (automatically goes to 2 columns) */
-    
     .lightbox-content {
         flex-direction: column;
         gap: 1rem;

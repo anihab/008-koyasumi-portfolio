@@ -27,7 +27,7 @@ collections:
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
       - label: "Order"
-        name: "order"
+        name: "image"
         widget: "number"
         value_type: "int"
         min: 0
@@ -48,7 +48,7 @@ collections:
             widget: "list"
             hint: "Drag to reorder. Each item is an illustration image; the preview shows thumbnails."
             field:
-              label: "Illustration Image"
+              label: "Image"
               name: "image"
               widget: "relation"
               collection: "illustrations"
