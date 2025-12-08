@@ -26,12 +26,12 @@ const Header = () => {
       <div className="header-inner">
         {/* Center Logo */}
         <div className={`logo-default ${scrolled ? "hidden" : ""}`}>
-          <img src="/images/icon.png" alt="Tiger Logo" height="48" />
+          <img src="../images/logo.png" alt="Tiger Logo" height="48" />
         </div>
 
         {/* Scrolled Logo */}
         <div className={`logo-scrolled ${scrolled ? "visible" : ""}`}>
-          <img src="" alt="Koyasumi" height="24" />
+          <img src="../images/logo-scrolled.png" alt="Koyasumi" height="24" />
         </div>
 
         {/* Hamburger button (visible on mobile) */}

@@ -144,7 +144,7 @@ const Gallery = () => {
 	const gridRef = useRef(null);
 	const itemRefs = useRef([]);
 
-	// Masonry layout effect - distributes items across columns to balance heights
+	// masonry layout effect
 	useEffect(() => {
 		if (!gridRef.current || images.length === 0) return;
 
@@ -153,21 +153,21 @@ const Gallery = () => {
 			const items = itemRefs.current.filter(Boolean);
 			if (items.length === 0) return;
 
-			// Determine number of columns based on viewport width
+			// determine number of columns based on viewport width
 			const gridWidth = grid.offsetWidth;
 			const minColWidth = 300;
-			const gap = 16; // 1rem in pixels
+			const gap = 16; // 16px = 1rem
 			const numCols = Math.max(1, Math.min(4, Math.floor((gridWidth + gap) / (minColWidth + gap))));
 
-			// Initialize column heights
+			// initialize column heights
 			const colHeights = Array(numCols).fill(0);
 			const colWidth = (gridWidth - gap * (numCols - 1)) / numCols;
 
-			// Place each item in the shortest column (masonry algorithm)
+			// masonry algorithm -- place each item in shortest column
 			items.forEach((item, idx) => {
 				if (!item) return;
 
-				// Find shortest column
+				// find shortest column
 				const shortestCol = colHeights.indexOf(Math.min(...colHeights));
 
 				// Position item
