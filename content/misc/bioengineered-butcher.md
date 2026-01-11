@@ -1,5 +1,5 @@
 ---
-title: bioengineered butcher
-image: /images/illustrations/2024bioengineerbutchercharacter.png
-alt: bioengineered butcher
+title: bioengineer butcher
+image: /images/misc/2024bioengineerbutchercharacter.PNG
+alt: bioengineer butcher
 ---

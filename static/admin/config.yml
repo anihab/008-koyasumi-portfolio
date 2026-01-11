@@ -2,10 +2,6 @@ backend:
   name: git-gateway
   branch: main
 
-# Store uploaded media directly in the project source so Gatsby can process them
-media_folder: "src/images/illustrations"
-public_folder: "/images/illustrations"
-
 publish_mode: editorial_workflow
 show_preview_links: true
 locale: "en"
@@ -21,6 +17,8 @@ collections:
     folder: "content/illustrations"
     create: true
     slug: "{{slug}}"
+    media_folder: "src/images/illustrations"
+    public_folder: "/images/illustrations"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }
@@ -32,6 +30,8 @@ collections:
     folder: "content/storyboard"
     create: true
     slug: "{{slug}}"
+    media_folder: "src/images/storyboard"
+    public_folder: "/images/storyboard"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }
@@ -43,6 +43,8 @@ collections:
     folder: "content/concept"
     create: true
     slug: "{{slug}}"
+    media_folder: "src/images/concept"
+    public_folder: "/images/concept"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }
@@ -54,6 +56,8 @@ collections:
     folder: "content/misc"
     create: true
     slug: "{{slug}}"
+    media_folder: "src/images/misc"
+    public_folder: "/images/misc"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }

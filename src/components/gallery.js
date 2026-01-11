@@ -66,13 +66,15 @@ const Gallery = () => {
 				});
 			}
 
-		// build lookup by filename for fast matching
+		// build lookup by filename for fast matching (case-insensitive)
 		const fileByName = {};
 		files.forEach((f) => {
 			const parts = (f.publicURL || "").split("/");
 			const basename = parts[parts.length - 1];
 			fileByName[basename] = f;
+			fileByName[basename.toLowerCase()] = f; // map lowercase for case-insensitive matching
 			fileByName[f.name] = f; // also map by name without extension
+			fileByName[f.name.toLowerCase()] = f; // map lowercase name too
 		});
 
 		// map markdown entries to images, preserving order of entries
@@ -80,7 +82,8 @@ const Gallery = () => {
 			.map((md) => {
 				const imgPath = md.frontmatter?.image || "";
 				const imgName = imgPath.split("/").pop();
-				const file = fileByName[imgName] || fileByName[imgName.replace(/\?.*$/, "")];
+				// try exact match first, then case-insensitive match
+				const file = fileByName[imgName] || fileByName[imgName.toLowerCase()] || fileByName[imgName.replace(/\?.*$/, "")];
 				return {
 					id: md.id,
 					title: md.frontmatter?.title || imgName || "",

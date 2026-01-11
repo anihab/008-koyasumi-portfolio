@@ -39,13 +39,15 @@ const ConceptGallery = () => {
 	const files = data?.allFile?.nodes || [];
 	const allMd = data?.allMarkdownRemark?.nodes || [];
 
-	// build lookup by filename for fast matching
+	// build lookup by filename for fast matching (case-insensitive)
 	const fileByName = {};
 	files.forEach((f) => {
 		const parts = (f.publicURL || "").split("/");
 		const basename = parts[parts.length - 1];
 		fileByName[basename] = f;
+		fileByName[basename.toLowerCase()] = f;
 		fileByName[f.name] = f;
+		fileByName[f.name.toLowerCase()] = f;
 	});
 
 	// map markdown entries to images
@@ -53,7 +55,7 @@ const ConceptGallery = () => {
 		.map((md) => {
 			const imgPath = md.frontmatter?.image || "";
 			const imgName = imgPath.split("/").pop();
-			const file = fileByName[imgName] || fileByName[imgName.replace(/\?.*$/, "")];
+			const file = fileByName[imgName] || fileByName[imgName.toLowerCase()] || fileByName[imgName.replace(/\?.*$/, "")];
 			return {
 				id: md.id,
 				title: md.frontmatter?.title || imgName || "",
