@@ -27,8 +27,41 @@ collections:
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
 
-  - label: "Settings"
-    name: "settings"
+  - name: "storyboard"
+    label: "Storyboard"
+    folder: "content/storyboard"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Alt Text", name: "alt", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+  - name: "concept"
+    label: "Concept"
+    folder: "content/concept"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Alt Text", name: "alt", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+  - name: "misc"
+    label: "Misc"
+    folder: "content/misc"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Alt Text", name: "alt", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+  - name: "settings"
+    label: "Settings"
     editor:
       preview: true
     files:
