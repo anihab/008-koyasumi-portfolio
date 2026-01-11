@@ -1,5 +1,6 @@
 ---
-title: minho
-image: /images/illustrations/2025minho.png
-order: 3
+title: "minho"
+image: "/images/illustrations/2025minho.png"
+alt: "minho"
+description: ""
 ---

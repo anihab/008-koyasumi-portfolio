@@ -1,5 +1,6 @@
 ---
-title: vy
-image: /images/illustrations/2024vy.png
-order: 1
+title: "vy"
+image: "/images/illustrations/2024vy.png"
+alt: "vy"
+description: ""
 ---

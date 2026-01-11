@@ -19,4 +19,8 @@ orderImages:
   - /images/illustrations/2023seulgi.png
   - /images/illustrations/2024afterlove.png
   - /images/illustrations/2024fear.png
+  - /images/illustrations/2024channie.jpg
+  - /images/illustrations/2023seungkim.png
+  - /images/illustrations/2024afterlove.png
+  - /images/illustrations/2025minho.png
 ---

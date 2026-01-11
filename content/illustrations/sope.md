@@ -1,5 +1,6 @@
 ---
-title: SOPE
-image: /images/illustrations/2024sope1.png
-order: 2
+title: "SOPE"
+image: "/images/illustrations/2024sope1.png"
+alt: "SOPE"
+description: ""
 ---
