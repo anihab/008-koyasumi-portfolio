@@ -21,7 +21,7 @@ const Gallery = () => {
 				}
 				allMarkdownRemark(
 					filter: { fileAbsolutePath: { regex: "/content/illustrations/" } }
-					sort: { fields: [frontmatter___order, frontmatter___title], order: [ASC, ASC] }
+					sort: { fields: [frontmatter___title], order: [ASC] }
 				) {
 					nodes {
 						id
@@ -47,7 +47,7 @@ const Gallery = () => {
 
 		const files = data?.allFile?.nodes || [];
 			const allMd = data?.allMarkdownRemark?.nodes || [];
-			// already filtered and sorted from the GraphQL query (numeric order, then title)
+			// already filtered and sorted from the GraphQL query (alphabetical by title)
 			let entries = allMd;
 
 			// apply optional drag-and-drop order from settings if present
