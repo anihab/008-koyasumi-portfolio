@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "gatsby";
+import logo from "../images/logo.png";
+import logoScrolled from "../images/logo-scrolled.png";
 
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -26,12 +28,12 @@ const Header = () => {
       <div className="header-inner">
         {/* Center Logo */}
         <div className={`logo-default ${scrolled ? "hidden" : ""}`}>
-          <img src="../images/logo.png" alt="Tiger Logo" height="48" />
+          <img src={logo} alt="Tiger Logo" height="48" />
         </div>
 
         {/* Scrolled Logo */}
         <div className={`logo-scrolled ${scrolled ? "visible" : ""}`}>
-          <img src="../images/logo-scrolled.png" alt="Koyasumi" height="24" />
+          <img src={logoScrolled} alt="Koyasumi" height="24" />
         </div>
 
         {/* Hamburger button (visible on mobile) */}
