@@ -1,7 +1,7 @@
 ---
 title: "z"
-image: "/images/misc/2024z.PNG"
+image: "/images/misc/2024z.jpg"
 alt: "z"
-category: "fanart"
+category: "sketches"
 description: ""
 ---
