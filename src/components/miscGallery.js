@@ -29,6 +29,7 @@ const MiscGallery = () => {
 						title
 						image
 						alt
+						category
 						description
 					}
 				}
@@ -59,6 +60,7 @@ const MiscGallery = () => {
 			return {
 				id: md.id,
 				title: md.frontmatter?.title || imgName || "",
+				category: md.frontmatter?.category || "",
 				alt: md.frontmatter?.alt || md.frontmatter?.title || "",
 				desc: md.frontmatter?.description || "",
 				thumb: file?.childImageSharp ? getImage(file.childImageSharp.gatsbyImageData) : null,
@@ -67,13 +69,20 @@ const MiscGallery = () => {
 		})
 		.filter(Boolean);
 
+	// get unique categories
+	const categories = Array.from(new Set(images.map(img => img.category).filter(Boolean)));
+
 	const [open, setOpen] = useState(false);
 	const [currentIndex, setCurrentIndex] = useState(0);
+	const [selectedCategory, setSelectedCategory] = useState(null);
 	const lightboxRef = useRef(null);
 	const closeBtnRef = useRef(null);
 	const startXRef = useRef(0);
 	const gridRef = useRef(null);
 	const itemRefs = useRef([]);
+
+	// filter images by selected category
+	const filteredImages = selectedCategory ? images.filter(img => img.category === selectedCategory) : images;
 
 	const openAt = useCallback((index) => {
 		setCurrentIndex(index);
@@ -82,11 +91,11 @@ const MiscGallery = () => {
 
 	const close = useCallback(() => setOpen(false), []);
 	const prev = useCallback(() => setCurrentIndex((i) => Math.max(0, i - 1)), []);
-	const next = useCallback(() => setCurrentIndex((i) => Math.min(images.length - 1, i + 1)), [images.length]);
+	const next = useCallback(() => setCurrentIndex((i) => Math.min(filteredImages.length - 1, i + 1)), [filteredImages.length]);
 
 	// masonry layout effect
 	useEffect(() => {
-		if (!gridRef.current || images.length === 0) return;
+		if (!gridRef.current || filteredImages.length === 0) return;
 
 		const layoutMasonry = () => {
 			const grid = gridRef.current;
@@ -133,7 +142,7 @@ const MiscGallery = () => {
 			window.removeEventListener('resize', handleResize);
 			clearTimeout(timer);
 		};
-	}, [images]);
+	}, [filteredImages]);
 
 	useEffect(() => {
 		function onKey(e) {
@@ -164,9 +173,48 @@ const MiscGallery = () => {
 
 	return (
 		<>
+			{categories.length > 0 && (
+				<div style={{ padding: "2rem 1rem", textAlign: "center" }}>
+					<button
+						onClick={() => setSelectedCategory(null)}
+						style={{
+							padding: "0.5rem 1rem",
+							marginRight: "0.5rem",
+							backgroundColor: selectedCategory === null ? "#fff" : "transparent",
+							color: selectedCategory === null ? "#000" : "#fff",
+							border: "1px solid #fff",
+							borderRadius: "4px",
+							cursor: "pointer",
+							fontSize: "0.9rem",
+							marginBottom: "0.5rem",
+						}}
+					>
+						All
+					</button>
+					{categories.map((cat) => (
+						<button
+							key={cat}
+							onClick={() => setSelectedCategory(cat)}
+							style={{
+								padding: "0.5rem 1rem",
+								marginRight: "0.5rem",
+								backgroundColor: selectedCategory === cat ? "#fff" : "transparent",
+								color: selectedCategory === cat ? "#000" : "#fff",
+								border: "1px solid #fff",
+								borderRadius: "4px",
+								cursor: "pointer",
+								fontSize: "0.9rem",
+								marginBottom: "0.5rem",
+							}}
+						>
+							{cat}
+						</button>
+					))}
+				</div>
+			)}
 			<div id="gallery" className="gallery">
 				<div className="grid masonry" ref={gridRef}>
-					{images.map((img, i) => (
+					{filteredImages.map((img, i) => (
 						<div
 							key={img.id}
 							ref={(el) => (itemRefs.current[i] = el)}
@@ -196,19 +244,19 @@ const MiscGallery = () => {
 				className={`lightbox ${open ? "active" : ""}`}
 				role="dialog"
 				aria-modal="true"
-				aria-label={images[currentIndex]?.title || "Image preview"}
+				aria-label={filteredImages[currentIndex]?.title || "Image preview"}
 				onClick={(e) => {
 					if (e.target === lightboxRef.current) close();
 				}}
 			>
 				<div className="lightbox-content">
-					{images[currentIndex]?.full ? (
-						<img id="lightbox-img" src={images[currentIndex].full} alt={images[currentIndex].title || `Image ${currentIndex + 1}`} />
+					{filteredImages[currentIndex]?.full ? (
+						<img id="lightbox-img" src={filteredImages[currentIndex].full} alt={filteredImages[currentIndex].title || `Image ${currentIndex + 1}`} />
 					) : (
-						images[currentIndex]?.thumb && <GatsbyImage image={images[currentIndex].thumb} alt={images[currentIndex].title} />
+						filteredImages[currentIndex]?.thumb && <GatsbyImage image={filteredImages[currentIndex].thumb} alt={filteredImages[currentIndex].title} />
 					)}
 					<div className="lightbox-info">
-						<h3 id="lightbox-title">{images[currentIndex].title}</h3>
+						<h3 id="lightbox-title">{filteredImages[currentIndex].title}</h3>
 					</div>
 				</div>
 
@@ -226,7 +274,7 @@ const MiscGallery = () => {
 					id="next"
 					className="lightbox-nav next"
 					onClick={next}
-					style={{ display: currentIndex === images.length - 1 ? "none" : "flex" }}
+					style={{ display: currentIndex === filteredImages.length - 1 ? "none" : "flex" }}
 					aria-label="Next image"
 				>
 					›

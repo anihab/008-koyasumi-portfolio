@@ -61,6 +61,7 @@ collections:
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Image", name: "image", widget: "image" }
+      - { label: "Category", name: "category", widget: "string", required: false }
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
 
