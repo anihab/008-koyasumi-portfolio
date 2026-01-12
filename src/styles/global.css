@@ -339,6 +339,32 @@ nav a:hover {
 /* ensure buttons are clickable (no pointer-events lost) */
 .lightbox-nav, .lightbox-close { pointer-events: auto; }
 
+/* ========== FILTER BAR ========== */
+.filter-bar {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.filter-bar button {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: all 0.3s;
+    color: #ccc;
+}
+
+.filter-bar button:hover,
+.filter-bar button.active {
+    background: #fff;
+    color: #161616;
+    border-color: #fff;
+}
+
 /* ========== MOBILE ========== */
 @media (max-width: 768px) {
     .lightbox-content {

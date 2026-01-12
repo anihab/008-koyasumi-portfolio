@@ -174,20 +174,10 @@ const MiscGallery = () => {
 	return (
 		<>
 			{categories.length > 0 && (
-				<div style={{ padding: "2rem 1rem", textAlign: "center" }}>
+			<div className="filter-bar" style={{ marginTop: "120px" }}>
 					<button
 						onClick={() => setSelectedCategory(null)}
-						style={{
-							padding: "0.5rem 1rem",
-							marginRight: "0.5rem",
-							backgroundColor: selectedCategory === null ? "#fff" : "transparent",
-							color: selectedCategory === null ? "#000" : "#fff",
-							border: "1px solid #fff",
-							borderRadius: "4px",
-							cursor: "pointer",
-							fontSize: "0.9rem",
-							marginBottom: "0.5rem",
-						}}
+						className={selectedCategory === null ? "active" : ""}
 					>
 						All
 					</button>
@@ -195,17 +185,7 @@ const MiscGallery = () => {
 						<button
 							key={cat}
 							onClick={() => setSelectedCategory(cat)}
-							style={{
-								padding: "0.5rem 1rem",
-								marginRight: "0.5rem",
-								backgroundColor: selectedCategory === cat ? "#fff" : "transparent",
-								color: selectedCategory === cat ? "#000" : "#fff",
-								border: "1px solid #fff",
-								borderRadius: "4px",
-								cursor: "pointer",
-								fontSize: "0.9rem",
-								marginBottom: "0.5rem",
-							}}
+							className={selectedCategory === cat ? "active" : ""}
 						>
 							{cat}
 						</button>
