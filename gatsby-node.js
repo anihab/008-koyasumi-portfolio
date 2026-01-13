@@ -15,6 +15,12 @@ exports.createSchemaCustomization = ({ actions }) => {
       description: String
       order: Int
       orderImages: [String]
+      category: String
+      media: StoryboardMedia
+    }
+    type StoryboardMedia {
+      file: String
+      type: String
     }
   `;
   createTypes(typeDefs);
