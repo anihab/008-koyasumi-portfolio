@@ -54,7 +54,6 @@ const Header = () => {
         <nav id="main-nav" className={`${menuOpen ? "open" : ""}`}>
           <Link to="/" onClick={() => setMenuOpen(false)}>ILLUSTRATION</Link>
           <Link to="/storyboard" onClick={() => setMenuOpen(false)}>STORYBOARD</Link>
-          <Link to="/concept" onClick={() => setMenuOpen(false)}>CONCEPT</Link>
           <Link to="/misc" onClick={() => setMenuOpen(false)}>MISC</Link>
           <Link to="/profile" onClick={() => setMenuOpen(false)}>PROFILE</Link>
         </nav>

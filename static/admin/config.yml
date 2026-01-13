@@ -30,24 +30,16 @@ collections:
     folder: "content/storyboard"
     create: true
     slug: "{{slug}}"
-    media_folder: "src/images/storyboard"
-    public_folder: "/images/storyboard"
+    media_folder: "src/media/storyboard"
+    public_folder: "/media/storyboard"
     fields:
       - { label: "Title", name: "title", widget: "string" }
-      - { label: "Image", name: "image", widget: "image" }
-      - { label: "Alt Text", name: "alt", widget: "string", required: false }
-      - { label: "Description", name: "description", widget: "text", required: false }
-
-  - name: "concept"
-    label: "Concept"
-    folder: "content/concept"
-    create: true
-    slug: "{{slug}}"
-    media_folder: "src/images/concept"
-    public_folder: "/images/concept"
-    fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Image", name: "image", widget: "image" }
+      - label: "Media"
+        name: "media"
+        widget: "object"
+        fields:
+          - { label: "File (Image, PDF, or Video)", name: "file", widget: "file" }
+          - { label: "Type", name: "type", widget: "select", options: ["image", "pdf", "video"] }
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
 

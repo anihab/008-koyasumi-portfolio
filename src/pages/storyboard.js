@@ -1,14 +1,14 @@
 import * as React from "react";
 import Header from "../components/header";
-import StoryboardGallery from "../components/storyboardGallery";
+import StoryboardCards from "../components/storyboardCards";
 
 const StoryboardPage = () => {
   return (
-    <main style={{ backgroundColor: "#0f0f0f", minHeight: "200vh", color: "#fff" }}>
+    <main style={{ backgroundColor: "#0f0f0f", minHeight: "100vh", color: "#fff" }}>
       <Header />
 
       <section>
-        <StoryboardGallery />
+        <StoryboardCards />
       </section>
     </main>
   );
