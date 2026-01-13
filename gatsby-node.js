@@ -15,6 +15,7 @@ exports.createSchemaCustomization = ({ actions }) => {
       description: String
       order: Int
       orderImages: [String]
+      orderMisc: [String]
       category: String
       media: StoryboardMedia
     }
