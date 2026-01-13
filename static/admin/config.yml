@@ -6,6 +6,13 @@ publish_mode: editorial_workflow
 show_preview_links: true
 locale: "en"
 
+media_folder: "src/images"
+media_library:
+  name: cloudinary
+  config:
+    cloud_name: koyasumi
+    api_key: test
+
 slug:
   encoding: "ascii"
   clean_accents: true
