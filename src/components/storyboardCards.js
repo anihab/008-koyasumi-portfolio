@@ -58,7 +58,7 @@ const StoryboardCards = () => {
 			case "image":
 				if (file?.childImageSharp) {
 					return (
-						<div style={{ width: "100%", height: "300px", overflow: "hidden" }}>
+						<div style={{ width: "100%", height: "100%", overflow: "cover" }}>
 							<GatsbyImage
 								image={getImage(file)}
 								alt="Storyboard item"
@@ -71,7 +71,7 @@ const StoryboardCards = () => {
 					<img
 						src={media.file}
 						alt="Storyboard item"
-						style={{ width: "100%", height: "300px", objectFit: "cover" }}
+						style={{ width: "100%", height: "100%", objectFit: "cover" }}
 					/>
 				);
 
@@ -80,13 +80,13 @@ const StoryboardCards = () => {
 					<div
 						style={{
 							width: "100%",
-							height: "300px",
+							height: "100%",
 							display: "flex",
 							alignItems: "center",
 							justifyContent: "center",
-							backgroundColor: "#1a1a1a",
-							fontSize: "3rem",
 							cursor: "pointer",
+							overflow: "hidden",
+							position: "relative",
 						}}
 						onClick={() => window.open(media.file, "_blank")}
 						role="button"
@@ -95,16 +95,45 @@ const StoryboardCards = () => {
 							if (e.key === "Enter") window.open(media.file, "_blank");
 						}}
 					>
-						📄
+						<iframe
+							src={`${media.file}#toolbar=0`}
+							style={{
+								width: "100%",
+								height: "100%",
+								border: "none",
+								pointerEvents: "none",
+							}}
+							title="PDF Preview"
+						/>
+						<div
+							style={{
+								position: "absolute",
+								top: 0,
+								left: 0,
+								right: 0,
+								bottom: 0,
+								display: "flex",
+								alignItems: "center",
+								justifyContent: "center",
+								opacity: 0,
+								transition: "opacity 0.3s",
+							}}
+							className="pdf-overlay"
+						>
+							<span style={{ fontSize: "1.2rem", color: "#fff", fontWeight: "bold" }}>
+								Click to open PDF
+							</span>
+						</div>
 					</div>
 				);
 
 			case "video":
 				return (
 					<video
-						style={{ width: "100%", height: "300px", objectFit: "cover", backgroundColor: "#000" }}
+						style={{ width: "100%", height: "100%", objectFit: "cover", backgroundColor: "#000" }}
 						controls
 						preload="metadata"
+						poster={media.poster}
 					>
 						<source src={media.file} />
 						Your browser does not support the video tag.
@@ -119,10 +148,11 @@ const StoryboardCards = () => {
 	return (
 		<div
 			style={{
-				display: "grid",
-				gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+				display: "flex",
+				flexDirection: "column",
 				gap: "2rem",
 				padding: "2rem",
+				paddingTop: "150px",
 				maxWidth: "1400px",
 				margin: "0 auto",
 			}}
@@ -132,11 +162,13 @@ const StoryboardCards = () => {
 					key={item.id}
 					style={{
 						backgroundColor: "#1a1a1a",
-						borderRadius: "8px",
+						borderRadius: "0 24px 0 24px",
 						overflow: "hidden",
 						boxShadow: "0 4px 6px rgba(0, 0, 0, 0.5)",
 						transition: "transform 0.3s, box-shadow 0.3s",
 						cursor: "pointer",
+						position: "relative",
+						height: "400px",
 					}}
 					onMouseEnter={(e) => {
 						e.currentTarget.style.transform = "translateY(-8px)";
@@ -147,31 +179,57 @@ const StoryboardCards = () => {
 						e.currentTarget.style.boxShadow = "0 4px 6px rgba(0, 0, 0, 0.5)";
 					}}
 				>
-					{renderMediaContent(item.frontmatter.media)}
+<div style={{ position: "absolute", width: "100%", height: "100%", top: 0, left: 0 }}>
+						<div style={{ width: "100%", height: "100%" }}>{renderMediaContent(item.frontmatter.media)}</div>
 
-					<div style={{ padding: "1.5rem" }}>
-						<h3
+						<div
 							style={{
-								margin: "0 0 0.5rem 0",
-								fontSize: "1.3rem",
-								fontWeight: "600",
-								color: "#fff",
+								position: "absolute",
+								top: 0,
+								left: 0,
+								right: 0,
+								padding: "2rem",
+								zIndex: 10,
 							}}
 						>
-							{item.frontmatter.title}
-						</h3>
-
-						{item.frontmatter.description && (
-							<p
+							<h3
 								style={{
 									margin: "0",
-									fontSize: "0.95rem",
-									color: "#aaa",
-									lineHeight: "1.5",
+									fontSize: "1.8rem",
+									fontWeight: "700",
+									color: "#fff",
+									textTransform: "uppercase",
+									letterSpacing: "0.1em",
+									lineHeight: "1.2",
 								}}
 							>
-								{item.frontmatter.description}
-							</p>
+								{item.frontmatter.title}
+							</h3>
+						</div>
+
+						{item.frontmatter.description && (
+							<div
+								style={{
+									position: "absolute",
+									bottom: 0,
+									left: 0,
+									right: 0,
+									padding: "2rem",
+									background: "linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.9) 100%)",
+									zIndex: 10,
+								}}
+							>
+								<p
+									style={{
+										margin: "0",
+										fontSize: "0.95rem",
+										color: "#ccc",
+										lineHeight: "1.5",
+									}}
+								>
+									{item.frontmatter.description}
+								</p>
+							</div>
 						)}
 					</div>
 				</div>

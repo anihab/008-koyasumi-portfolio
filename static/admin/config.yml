@@ -37,7 +37,7 @@ collections:
     folder: "content/storyboard"
     create: true
     slug: "{{slug}}"
-    media_folder: "src/media/storyboard"
+    media_folder: "static/media/storyboard"
     public_folder: "/media/storyboard"
     fields:
       - { label: "Title", name: "title", widget: "string" }
