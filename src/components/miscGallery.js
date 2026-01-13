@@ -34,11 +34,17 @@ const MiscGallery = () => {
 					}
 				}
 			}
+			settingsMarkdown: markdownRemark(fileAbsolutePath: { regex: "/gallery-order/" }) {
+				frontmatter {
+					orderMisc
+				}
+			}
 		}
 	`);
 
 	const files = data?.allFile?.nodes || [];
 	const allMd = data?.allMarkdownRemark?.nodes || [];
+	const orderMisc = data?.settingsMarkdown?.frontmatter?.orderMisc || [];
 
 	// build lookup by filename for fast matching (case-insensitive)
 	const fileByName = {};
@@ -65,9 +71,23 @@ const MiscGallery = () => {
 				desc: md.frontmatter?.description || "",
 				thumb: file?.childImageSharp ? getImage(file.childImageSharp.gatsbyImageData) : null,
 				full: file?.publicURL || imgPath || null,
+				imagePath: imgPath,
 			};
 		})
-		.filter(Boolean);
+		.filter(Boolean)
+		.sort((a, b) => {
+			const aIndex = orderMisc.indexOf(a.imagePath);
+			const bIndex = orderMisc.indexOf(b.imagePath);
+			
+			// If both are in orderMisc, sort by that order
+			if (aIndex !== -1 && bIndex !== -1) return aIndex - bIndex;
+			// If only a is in orderMisc, it comes first
+			if (aIndex !== -1) return -1;
+			// If only b is in orderMisc, it comes first
+			if (bIndex !== -1) return 1;
+			// If neither is in orderMisc, keep original order
+			return 0;
+		});
 
 	// get unique categories
 	const categories = Array.from(new Set(images.map(img => img.category).filter(Boolean)));

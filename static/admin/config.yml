@@ -74,15 +74,29 @@ collections:
         file: "content/settings/gallery-order.md"
         fields:
           - { label: "Title", name: "title", widget: "string", default: "Gallery Order" }
-          - label: "Order"
+          - label: "Illustration Order"
             name: "orderImages"
             widget: "list"
-            hint: "Drag to reorder. Each item is an image; the preview shows thumbnails."
+            hint: "Drag to reorder illustrations. Each item is an image; the preview shows thumbnails."
+            required: false
             field:
               label: "Illustration Image"
               name: "image"
               widget: "relation"
               collection: "illustrations"
+              search_fields: ["title"]
+              value_field: "image"
+              display_fields: ["title"]
+          - label: "Misc Gallery Order"
+            name: "orderMisc"
+            widget: "list"
+            hint: "Drag to reorder misc gallery items. Each item is an image; the preview shows thumbnails."
+            required: false
+            field:
+              label: "Misc Image"
+              name: "image"
+              widget: "relation"
+              collection: "misc"
               search_fields: ["title"]
               value_field: "image"
               display_fields: ["title"]
