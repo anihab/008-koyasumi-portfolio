@@ -193,8 +193,48 @@ const MiscGallery = () => {
 
 	return (
 		<>
+			{/* Section Header */}
+			<div
+				style={{
+					paddingLeft: "3rem",
+					paddingRight: "3rem",
+					marginTop: "2rem",
+					marginBottom: "1rem",
+					position: "relative",
+				}}
+			>
+				<div
+					style={{
+						display: "flex",
+						alignItems: "center",
+						gap: "1rem",
+						marginBottom: "2rem",
+					}}
+				>
+					<div
+						style={{
+							width: "6px",
+							height: "40px",
+							background: "#701d17",
+						}}
+					/>
+					<h2
+						style={{
+							margin: "0",
+							fontSize: "2.2rem",
+							fontWeight: "900",
+							color: "#fff",
+							textTransform: "uppercase",
+							letterSpacing: "0.15em",
+						}}
+					>
+						Miscellaneous
+					</h2>
+				</div>
+			</div>
+
 			{categories.length > 0 && (
-			<div className="filter-bar" style={{ marginTop: "120px" }}>
+			<div className="filter-bar" style={{ marginTop: "20px" }}>
 					<button
 						onClick={() => setSelectedCategory(null)}
 						className={selectedCategory === null ? "active" : ""}
