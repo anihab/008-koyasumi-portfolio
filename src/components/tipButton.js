@@ -20,9 +20,6 @@ const TipButton = () => {
 				padding: "0",
 				transition: "transform 0.3s ease",
 				transform: isHovered ? "scale(1.08)" : "scale(1)",
-				display: "flex",
-				flexDirection: "column",
-				alignItems: "center",
 				gap: "1rem",
 			}}
 			aria-label="Support with a tip"
@@ -31,9 +28,6 @@ const TipButton = () => {
 				style={{
 					width: "150px",
 					height: "150px",
-					display: "flex",
-					alignItems: "center",
-					justifyContent: "center",
 					transition: "filter 0.3s ease",
 				}}
 			>
