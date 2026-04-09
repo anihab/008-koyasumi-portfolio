@@ -22,7 +22,6 @@ orderImages:
   - /images/illustrations/2024afterlove.png
   - /images/illustrations/2024fear.png
 orderMisc:
-  - /images/misc/2024alena.jpg
   - /images/misc/2024afterlove.png
   - /images/misc/2024candy.png
   - /images/misc/2024camiladay.png
