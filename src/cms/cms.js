@@ -1,6 +1,33 @@
 import CMS from 'netlify-cms-app';
 import React from 'react';
 
+// Preview template for Illustrations collection
+const IllustrationPreview = ({ entry, getAsset }) => {
+	const data = entry.getIn(['data']).toJS();
+	const image = getAsset(data.image);
+	return (
+		<div style={{ padding: 16 }}>
+			<h3>{data.title || 'Untitled'}</h3>
+			{image && <img src={String(image)} alt={data.alt || data.title} style={{ maxWidth: '100%', maxHeight: 400, borderRadius: 8 }} />}
+			{data.description && <p style={{ marginTop: 12, opacity: 0.8 }}>{data.description}</p>}
+		</div>
+	);
+};
+
+// Preview template for Misc collection
+const MiscPreview = ({ entry, getAsset }) => {
+	const data = entry.getIn(['data']).toJS();
+	const image = getAsset(data.image);
+	return (
+		<div style={{ padding: 16 }}>
+			<h3>{data.title || 'Untitled'}</h3>
+			{data.category && <p style={{ fontSize: 12, opacity: 0.6, marginBottom: 8 }}>Category: {data.category}</p>}
+			{image && <img src={String(image)} alt={data.alt || data.title} style={{ maxWidth: '100%', maxHeight: 400, borderRadius: 8 }} />}
+			{data.description && <p style={{ marginTop: 12, opacity: 0.8 }}>{data.description}</p>}
+		</div>
+	);
+};
+
 // Visual Drag-and-Drop Order Preview for Gallery Order Settings
 const GalleryOrderPreview = ({ entry, getAsset }) => {
 	const data = entry.getIn(['data']).toJS();
@@ -27,6 +54,8 @@ const GalleryOrderPreview = ({ entry, getAsset }) => {
 	);
 };
 
+CMS.registerPreviewTemplate('illustrations', IllustrationPreview);
+CMS.registerPreviewTemplate('misc', MiscPreview);
 CMS.registerPreviewTemplate('gallery_order', GalleryOrderPreview);
 
 CMS.init();
