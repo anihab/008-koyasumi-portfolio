@@ -11,7 +11,7 @@ const ProfilePage = () => {
 
   return (
     <main style={{ backgroundColor: "#0f0f0f", minHeight: "200vh", color: "#fff" }}>
-      <Header />
+      <Header onOpenFAQ={() => setFaqOpen(true)} />
 
       <FAQModal isOpen={faqOpen} onClose={() => setFaqOpen(false)} />
 

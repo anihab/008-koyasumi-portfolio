@@ -1,6 +1,6 @@
 ---
-title: "2023seulgi"
+title: "SEULGI"
 image: "/images/illustrations/2023seulgi"
-alt: ""
+alt: "SEULGI"
 description: ""
 ---

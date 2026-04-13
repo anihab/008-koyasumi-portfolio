@@ -1,6 +1,6 @@
 ---
-title: "2024grief"
+title: "GRIEF"
 image: "/images/illustrations/2024grief-1-.png"
-alt: ""
+alt: "GRIEF"
 description: ""
 ---

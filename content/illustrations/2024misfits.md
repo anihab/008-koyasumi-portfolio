@@ -1,6 +1,6 @@
 ---
-title: "2024misfits"
+title: "MISFITS"
 image: "/images/illustrations/2024misfits-1-.jpg"
-alt: ""
+alt: "MISFITS"
 description: ""
 ---

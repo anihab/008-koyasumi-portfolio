@@ -1,6 +1,6 @@
 ---
-title: "2025openwound"
+title: "OPEN WOUND"
 image: "/images/illustrations/2025openwound-remaster-.png"
-alt: ""
+alt: "OPEN WOUND"
 description: ""
 ---

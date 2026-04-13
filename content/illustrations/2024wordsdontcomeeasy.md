@@ -1,6 +1,6 @@
 ---
-title: "2024wordsdontcomeeasy"
+title: "WORDS DONT COME EASY"
 image: "/images/illustrations/2024wordsdontcomeeasy-1-.png"
-alt: ""
+alt: "WORDS DONT COME EASY"
 description: ""
 ---

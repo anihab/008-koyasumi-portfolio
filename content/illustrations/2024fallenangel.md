@@ -1,6 +1,6 @@
 ---
-title: "2024fallenangel"
+title: "FALLEN ANGEL"
 image: "/images/illustrations/2024fallenangel2.png"
-alt: ""
+alt: "FALLEN ANGEL"
 description: ""
 ---

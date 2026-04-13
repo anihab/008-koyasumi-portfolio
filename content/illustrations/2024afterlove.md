@@ -1,6 +1,6 @@
 ---
-title: "2024afterlove"
+title: "AFTER LOVE"
 image: "/images/illustrations/2024afterlove"
-alt: ""
+alt: "AFTER LOVE"
 description: ""
 ---

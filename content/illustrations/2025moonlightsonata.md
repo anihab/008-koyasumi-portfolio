@@ -1,6 +1,6 @@
 ---
-title: "2025moonlightsonata"
+title: "MOONLIGHT SONATA"
 image: "/images/illustrations/2025moonlightsonata1.png"
-alt: ""
+alt: "MOONLIGHT SONATA"
 description: ""
 ---

@@ -1,6 +1,6 @@
 ---
-title: "2025minho"
+title: "MINHO"
 image: "/images/illustrations/2025minho.png"
-alt: ""
+alt: "MINHO"
 description: ""
 ---

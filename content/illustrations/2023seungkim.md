@@ -1,6 +1,6 @@
 ---
-title: "2023seungkim"
+title: "SEUNGKIM"
 image: "/images/illustrations/2023seungkim"
-alt: ""
+alt: "SEUNGKIM"
 description: ""
 ---

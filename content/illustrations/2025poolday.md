@@ -1,6 +1,6 @@
 ---
-title: "2025poolday"
+title: "POOL DAY"
 image: "/images/illustrations/2025poolday.png"
-alt: ""
+alt: "POOL DAY"
 description: ""
 ---
