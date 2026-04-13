@@ -1,7 +1,6 @@
 ---
-title: "2022candidofaffection"
-image: "/images/illustrations/2022candidofaffection.png"
-alt: "2022candidofaffection"
+title: CANDID OF AFFECTION
+image: /images/illustrations/2022candidofaffection.png
+alt: ""
 description: ""
 ---
-
