@@ -1,8 +1,8 @@
 ---
 <<<<<<< HEAD
-title: "SEUNGKIM"
+title: "GROCERY STROLL"
 image: "/images/illustrations/2023seungkim.png"
-alt: "SEUNGKIM"
+alt: "GROCERY STROLL"
 =======
 title: GROCERY STROLL
 image: /images/illustrations/2023seungkim

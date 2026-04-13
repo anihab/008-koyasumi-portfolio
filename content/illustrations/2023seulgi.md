@@ -1,8 +1,8 @@
 ---
 <<<<<<< HEAD
-title: "SEULGI"
+title: "28 REASONS"
 image: "/images/illustrations/2023seulgi.png"
-alt: "SEULGI"
+alt: "28 REASONS"
 =======
 title: 28 REASONS
 image: /images/illustrations/2023seulgi
