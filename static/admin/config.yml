@@ -72,29 +72,21 @@ collections:
           - label: "Illustration Order"
             name: "orderImages"
             widget: "list"
-            hint: "Drag to reorder illustrations. Each item is an image; the preview shows thumbnails."
+            hint: "Drag to reorder illustrations. Each item is an image path."
             required: false
             field:
               label: "Illustration Image"
               name: "image"
-              widget: "relation"
-              collection: "illustrations"
-              search_fields: ["title"]
-              value_field: "image"
-              display_fields: ["title"]
+              widget: "string"
           - label: "Misc Gallery Order"
             name: "orderMisc"
             widget: "list"
-            hint: "Drag to reorder misc gallery items. Each item is an image; the preview shows thumbnails."
+            hint: "Drag to reorder misc gallery items. Each item is an image path."
             required: false
             field:
               label: "Misc Image"
               name: "image"
-              widget: "relation"
-              collection: "misc"
-              search_fields: ["title"]
-              value_field: "image"
-              display_fields: ["title"]
+              widget: "string"
 
 editor:
   preview: false
