@@ -5,10 +5,10 @@ orderImages:
   - /images/illustrations/2022noraebang.JPG
   - /images/illustrations/2024misfits-1-.jpg
   - /images/illustrations/2022floweringofyouth.jpg
-  - /images/illustrations/2022candidofaffection.png
   - /images/illustrations/2024afterlove.png
   - /images/illustrations/2024grief-1-.png
   - /images/illustrations/2025moonlightsonata1.png
+  - /images/illustrations/2022candidofaffection.png
   - /images/illustrations/2024cody-1-.png
   - /images/illustrations/2022.jpg
   - /images/illustrations/2023seungkim.png
@@ -25,11 +25,11 @@ orderImages:
   - /images/illustrations/2022slowdancing.JPG
   - "   Illustration Image
     /images/illustrations/2024channie.jpg/images/illustrations/2024fear.png"
+  - /images/illustrations/2024fallenangel2.png
   - /images/illustrations/2024wordsdontcomeeasy-1-.png
   - /images/illustrations/2022doongie.JPG
   - /images/illustrations/2023allnightchan.JPG
   - /images/illustrations/2022morningswithyou.JPG
-  - /images/illustrations/2024fallenangel2.png
   - /images/illustrations/2024saigon.jpg
   - /images/illustrations/2024sope1.png
   - /images/illustrations/2024channie.jpg
