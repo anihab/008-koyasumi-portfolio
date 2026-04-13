@@ -1,7 +1,6 @@
 ---
-title: "2022noraebang"
-image: "/images/illustrations/2022noraebang.JPG"
-alt: "2022noraebang"
+title: NORAEBANG
+image: /images/illustrations/2022noraebang.JPG
+alt: ""
 description: ""
 ---
-
