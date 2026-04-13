@@ -1,6 +1,6 @@
 ---
-title: "minho"
-image: "/images/illustrations/2025minho.png"
-alt: "minho"
+title: RACHA LOG
+image: /images/illustrations/2025minho.png
+alt: minho
 description: ""
 ---
