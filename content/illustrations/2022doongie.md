@@ -1,7 +1,6 @@
 ---
-title: "2022doongie"
-image: "/images/illustrations/2022doongie.JPG"
-alt: "2022doongie"
+title: BLISS
+image: /images/illustrations/2022doongie.JPG
+alt: ""
 description: ""
 ---
-
