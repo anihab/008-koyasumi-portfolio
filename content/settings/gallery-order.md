@@ -35,4 +35,5 @@ orderImages:
   - /images/illustrations/2024channie.jpg
   - /images/illustrations/2025minho.png
   - /images/illustrations/2025poolday.png
+  - /images/illustrations/2024sope1.png
 ---
