@@ -19,7 +19,7 @@ collections:
     folder: "content/illustrations"
     create: true
     slug: "{{slug}}"
-    media_folder: "src/images/illustrations"
+    media_folder: "/src/images/illustrations"
     public_folder: "/images/illustrations"
     fields:
       - { label: "Title", name: "title", widget: "string" }
@@ -32,7 +32,7 @@ collections:
     folder: "content/storyboard"
     create: true
     slug: "{{slug}}"
-    media_folder: "static/media/storyboard"
+    media_folder: "/static/media/storyboard"
     public_folder: "/media/storyboard"
     fields:
       - { label: "Title", name: "title", widget: "string" }
@@ -50,7 +50,7 @@ collections:
     folder: "content/misc"
     create: true
     slug: "{{slug}}"
-    media_folder: "src/images/misc"
+    media_folder: "/src/images/misc"
     public_folder: "/images/misc"
     fields:
       - { label: "Title", name: "title", widget: "string" }
