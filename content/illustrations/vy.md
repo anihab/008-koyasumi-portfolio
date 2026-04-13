@@ -1,6 +1,6 @@
 ---
-title: "vy"
-image: "/images/illustrations/2024vy.png"
-alt: "vy"
+title: BAOVY
+image: /images/illustrations/2024vy.png
+alt: vy
 description: ""
 ---
