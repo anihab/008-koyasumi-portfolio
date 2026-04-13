@@ -1,7 +1,6 @@
 ---
-title: "2023chisel_19_final"
-image: "/images/illustrations/2023chisel_19_final.jpg"
-alt: "2023chisel_19_final"
+title: "19"
+image: /images/illustrations/2023chisel_19_final.jpg
+alt: "19"
 description: ""
 ---
-
