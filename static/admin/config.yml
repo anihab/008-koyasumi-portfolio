@@ -77,24 +77,7 @@ collections:
             field:
               label: "Illustration Image"
               name: "image"
-              widget: "relation"
-              collection: "illustrations"
-              search_fields: ["title"]
-              value_field: "image"
-              display_fields: ["title"]
-          - label: "Misc Gallery Order"
-            name: "orderMisc"
-            widget: "list"
-            hint: "Drag to reorder misc gallery items. Each item is an image; the preview shows thumbnails."
-            required: false
-            field:
-              label: "Misc Image"
-              name: "image"
-              widget: "relation"
-              collection: "misc"
-              search_fields: ["title"]
-              value_field: "image"
-              display_fields: ["title"]
+              widget: "string"
 
 editor:
   preview: false

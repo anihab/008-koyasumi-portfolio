@@ -35,5 +35,4 @@ orderImages:
   - /images/illustrations/2025moonlightsonata1.png
   - /images/illustrations/2025openwound-remaster-.png
   - /images/illustrations/2025poolday.png
-orderMisc: null
 ---
