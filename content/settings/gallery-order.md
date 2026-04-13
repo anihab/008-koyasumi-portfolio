@@ -9,10 +9,11 @@ orderImages:
   - /images/illustrations/2024afterlove.png
   - /images/illustrations/2024grief-1-.png
   - /images/illustrations/2025moonlightsonata1.png
+  - /images/illustrations/2024cody-1-.png
   - /images/illustrations/2022.jpg
   - /images/illustrations/2023seungkim.png
-  - /images/illustrations/2023chisel_19_final.jpg
   - /images/illustrations/2023seulgi.png
+  - /images/illustrations/2023chisel_19_final.jpg
   - /images/illustrations/2025openwound-remaster-.png
   - /images/illustrations/2025littlemonster2.png
   - /images/illustrations/2025hero.png
@@ -28,12 +29,10 @@ orderImages:
   - /images/illustrations/2022doongie.JPG
   - /images/illustrations/2023allnightchan.JPG
   - /images/illustrations/2022morningswithyou.JPG
-  - /images/illustrations/2024cody-1-.png
   - /images/illustrations/2024fallenangel2.png
   - /images/illustrations/2024saigon.jpg
   - /images/illustrations/2024sope1.png
   - /images/illustrations/2024channie.jpg
   - /images/illustrations/2025minho.png
   - /images/illustrations/2025poolday.png
-  - /images/illustrations/2024sope1.png
 ---
