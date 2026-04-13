@@ -1,7 +1,6 @@
 ---
-title: "2022foreigner"
-image: "/images/illustrations/2022foreigner.JPG"
-alt: "2022foreigner"
+title: FOREIGNER
+image: /images/illustrations/2022foreigner.JPG
+alt: "2022"
 description: ""
 ---
-
