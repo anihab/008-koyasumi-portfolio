@@ -23,8 +23,8 @@ orderImages:
   - /images/illustrations/2022foreigner.JPG
   - /images/illustrations/2022burningpassion.png
   - /images/illustrations/2022slowdancing.JPG
-  - "   Illustration Image
-    /images/illustrations/2024channie.jpg/images/illustrations/2024fear.png"
+  - /images/illustrations/2024channie.jpg
+  - /images/illustrations/2024fear.png
   - /images/illustrations/2024fallenangel2.png
   - /images/illustrations/2024wordsdontcomeeasy-1-.png
   - /images/illustrations/2022doongie.JPG
