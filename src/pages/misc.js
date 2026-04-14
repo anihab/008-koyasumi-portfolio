@@ -1,16 +1,13 @@
 import * as React from "react";
 import Header from "../components/header";
-import MiscGallery from "../components/miscGallery";
+import MiscCategories from "../components/miscCategories";
 import Footer from "../components/footer";
-import banner from "../images/banner.png";
 
 const MiscPage = () => {
   return (
-    <main style={{ backgroundColor: "#0a0a0a", minHeight: "200vh", color: "#fff" }}>
+    <main style={{ backgroundColor: "#0a0a0a", minHeight: "100vh", color: "#fff" }}>
       <Header />
-      <section>
-        <MiscGallery />
-      </section>
+      <MiscCategories />
       <Footer />
     </main>
   );

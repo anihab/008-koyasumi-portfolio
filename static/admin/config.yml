@@ -60,6 +60,20 @@ collections:
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
 
+  - name: "misc_categories"
+    label: "Misc Categories"
+    folder: "content/misc/categories"
+    create: true
+    slug: "{{slug}}"
+    media_folder: "/src/images/misc/categories"
+    public_folder: "/images/misc/categories"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", hint: "e.g., 'comics' or '3d'" }
+      - { label: "Featured Image", name: "featuredImage", widget: "image" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Order", name: "order", widget: "number", default: 0 }
+
   - name: "settings"
     label: "Settings"
     editor:
