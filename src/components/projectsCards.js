@@ -74,7 +74,7 @@ const ProjectsCards = () => {
 					<img
 						src={media.file}
 						alt="project item"
-						style={{ width: "100%", height: "100%", objectFit: "cover" }}
+						style={{ width: "50%", height: "50%", objectFit: "cover" }}
 					/>
 				);
 
@@ -201,18 +201,15 @@ const ProjectsCards = () => {
 											height: "500px",
 											overflow: "hidden",
 											border: "4px solid #810100",
-											boxShadow: "8px 8px 0px rgba(112, 29, 23, 0.3)",
 											cursor: "pointer",
 											backgroundColor: "#000",
-											transition: "transform 0.3s ease, box-shadow 0.3s ease",
+											transition: "transform 0.3s ease",
 										}}
 										onMouseEnter={(e) => {
 											e.currentTarget.style.transform = "scale(1.02)";
-											e.currentTarget.style.boxShadow = "12px 12px 0px rgba(112, 29, 23, 0.5)";
 										}}
 										onMouseLeave={(e) => {
 											e.currentTarget.style.transform = "scale(1)";
-											e.currentTarget.style.boxShadow = "8px 8px 0px rgba(112, 29, 23, 0.3)";
 										}}
 									>
 										<div style={{ width: "100%", height: "100%" }}>
@@ -312,33 +309,6 @@ const ProjectsCards = () => {
 											View Video →
 										</a>
 									)}
-
-									{/* Click for details button */}
-									<button
-										onClick={() => setSelectedProject(item)}
-										style={{
-											padding: "12px 24px",
-											backgroundColor: "transparent",
-											color: "#810100",
-											border: "2px solid #810100",
-											fontWeight: "bold",
-											textTransform: "uppercase",
-											letterSpacing: "0.1em",
-											cursor: "pointer",
-											transition: "all 0.3s ease",
-											width: "fit-content",
-										}}
-										onMouseEnter={(e) => {
-											e.currentTarget.style.backgroundColor = "#863000";
-											e.currentTarget.style.color = "#fff";
-										}}
-										onMouseLeave={(e) => {
-											e.currentTarget.style.backgroundColor = "transparent";
-											e.currentTarget.style.color = "#810100";
-										}}
-									>
-										View Details →
-									</button>
 								</div>
 							</div>
 						</div>
@@ -363,13 +333,13 @@ const ProjectsCards = () => {
 				>
 					<div
 						style={{
-							backgroundColor: "#1a1a1a",
-							maxWidth: "900px",
+							backgroundColor: "#000",
+							maxWidth: "1000px",
 							maxHeight: "90vh",
 							overflowY: "auto",
 							padding: "3rem",
 							position: "relative",
-							border: "2px solid #810100",
+							border: "2px solid #863000",
 						}}
 						onClick={(e) => e.stopPropagation()}
 					>
@@ -383,7 +353,7 @@ const ProjectsCards = () => {
 								background: "transparent",
 								border: "none",
 								fontSize: "2rem",
-								color: "#701d17",
+								color: "#863000",
 								cursor: "pointer",
 								width: "40px",
 								height: "40px",
@@ -412,7 +382,6 @@ const ProjectsCards = () => {
 							>
 								{selectedProject.frontmatter.title}
 							</h2>
-							<div style={{ width: "6px", height: "40px", background: "#810100" }} />
 						</div>
 
 						{/* Featured image */}
@@ -421,7 +390,7 @@ const ProjectsCards = () => {
 								marginBottom: "2rem",
 								height: "400px",
 								overflow: "hidden",
-								border: "2px solid #810100",
+								border: "2px solid #863000",
 								backgroundColor: "#000",
 							}}
 						>
@@ -443,7 +412,7 @@ const ProjectsCards = () => {
 										letterSpacing: "0.1em",
 									}}
 								>
-									Project Details
+									Details
 								</h3>
 								<p
 									style={{

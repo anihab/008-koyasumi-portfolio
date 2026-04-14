@@ -2,6 +2,7 @@ import React, { useState } from "react"
 import Header from "../components/header";
 import TipButton from "../components/tipButton";
 import FAQModal from "../components/faqModal";
+import Footer from "../components/footer";
 import "../styles/profile.css"
 import character from "../images/character.png"
 
@@ -52,6 +53,8 @@ const ProfilePage = () => {
           </div>
         </div>
       </section>
+
+      <Footer />
     </main>
   );
 }
