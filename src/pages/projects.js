@@ -1,17 +1,17 @@
 import * as React from "react";
 import Header from "../components/header";
-import StoryboardCards from "../components/storyboardCards";
+import ProjectsCards from "../components/projectsCards";
 
-const StoryboardPage = () => {
+const ProjectsPage = () => {
   return (
     <main style={{ backgroundColor: "#0f0f0f", minHeight: "100vh", color: "#fff" }}>
       <Header />
 
       <section>
-        <StoryboardCards />
+        <ProjectsCards />
       </section>
     </main>
   );
 };
 
-export default StoryboardPage;
+export default ProjectsPage;

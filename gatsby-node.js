@@ -63,13 +63,14 @@ exports.createSchemaCustomization = ({ actions }) => {
       image: String
       alt: String
       description: String
+      videoLink: String
       order: Int
       orderImages: [String]
       orderMisc: [String]
       category: String
-      media: StoryboardMedia
+      media: ProjectsMedia
     }
-    type StoryboardMedia {
+    type ProjectsMedia {
       file: String
       type: String
     }
