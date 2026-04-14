@@ -2,6 +2,7 @@ import React, { useState } from "react"
 import Header from "../components/header";
 import TipButton from "../components/tipButton";
 import FAQModal from "../components/faqModal";
+import Footer from "../components/footer";
 import "../styles/profile.css"
 import character from "../images/character.png"
 
@@ -10,7 +11,7 @@ const ProfilePage = () => {
   const [faqOpen, setFaqOpen] = useState(false);
 
   return (
-    <main style={{ backgroundColor: "#0f0f0f", minHeight: "200vh", color: "#fff" }}>
+    <main style={{ backgroundColor: "#0a0a0a", minHeight: "200vh", color: "#fff" }}>
       <Header onOpenFAQ={() => setFaqOpen(true)} />
 
       <FAQModal isOpen={faqOpen} onClose={() => setFaqOpen(false)} />
@@ -52,6 +53,8 @@ const ProfilePage = () => {
           </div>
         </div>
       </section>
+
+      <Footer />
     </main>
   );
 }

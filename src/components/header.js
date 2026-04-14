@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "gatsby";
 import logo from "../images/logo.png";
-// import logoScrolled from "../images/logo-scrolled.png";
 
 const Header = ({ onOpenFAQ }) => {
   const [scrolled, setScrolled] = useState(false);
@@ -36,8 +35,8 @@ const Header = ({ onOpenFAQ }) => {
     <header className={scrolled ? "scrolled" : ""}>
       <div className="header-inner">
         {/* Center Logo */}
-        <div className={`logo-default ${scrolled ? "hidden" : ""}`} onClick={openLogoModal}>
-          <img src={logo} alt="Tiger Logo" height="48" />
+        <div className={`logo ${scrolled ? "hidden" : ""}`} onClick={openLogoModal}>
+          <img src={logo} alt="Tiger Logo" height="60" />
         </div>
 
         {/* Logo Modal */}
@@ -125,7 +124,7 @@ const Header = ({ onOpenFAQ }) => {
         {/* Navigation */}
         <nav id="main-nav" className={`${menuOpen ? "open" : ""}`}>
           <Link to="/" onClick={() => setMenuOpen(false)}>ILLUSTRATION</Link>
-          <Link to="/storyboard" onClick={() => setMenuOpen(false)}>PROJECTS</Link>
+          <Link to="/projects" onClick={() => setMenuOpen(false)}>PROJECTS</Link>
           <Link to="/concept" onClick={() => setMenuOpen(false)}>CONCEPT</Link>
           <Link to="/misc" onClick={() => setMenuOpen(false)}>OTHER</Link>
           <Link to="/profile" onClick={() => setMenuOpen(false)}>PROFILE</Link>
