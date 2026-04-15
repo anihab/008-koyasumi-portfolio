@@ -1,7 +1,7 @@
 .container {
-    background: #0f0f0f;
     height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
@@ -9,11 +9,10 @@
 .card {
     position: relative;
     width: 700px;
-    height: 400px;
-    background: #111;
-    color: white;
+    height: 350px;
+    color: #fff;
     padding: 20px;
-    border: 6px solid #701d17;
+    border: 6px solid #810100;
 }
 
 .header {
@@ -23,7 +22,7 @@
 }
 
 .kanji {
-    background: #701d17;
+    background: #810100;
     padding: 10px;
     font-size: 24px;
     font-weight: bold;
@@ -35,8 +34,8 @@
 
 .profile-img {
     position: absolute;
-    right: -30px;
-    top: 0;
+    right: -90px;
+    top: -30px;
     width: 350px;
 }
 
@@ -46,8 +45,18 @@
 
 .name {
     position: absolute;
-    top: 120px;
-    left: 40px;
+    top: -15px;
+    left: -40px;
+    transform: perspective(500px) rotate(-14deg) rotateX(0deg) rotateY(0deg);
+    transform-origin: left bottom;
+    z-index: 3;
+    line-height: 1;
+    transition: transform 220ms ease;
+    will-change: transform;
+}
+
+.name:hover {
+    transform: perspective(500px) rotate(-14deg) rotateX(10deg) rotateY(-8deg);
 }
 
 .name .small {
@@ -61,33 +70,84 @@
 }
 
 .info {
-    position: absolute;
-    top: 200px;
-    left: 40px;
-    max-width: 300px;
-    font-size: 14px;
+    position: relative;
+    margin-top: 2rem;
+    margin-left: 1rem;
+    max-width: 410px;
+    font-size: 16px;
     line-height: 1.5;
 }
 
 .buttons {
-    position: absolute;
-    bottom: 20px;
-    left: 259px;
     display: flex;
+    align-items: center;
     gap: 20px;
+    justify-content: flex-start;
+    width: 100%;
 }
 
-button {
-    background: #701d17;
-    color: white;
+.profile-actions {
+    display: flex;
+    align-items: center;
+    width: 752px;
+}
+
+.tip-overlap {
+    transform: translateY(-80px);
+    margin-right: 8px;
+}
+
+.social-buttons {
+    position: absolute;
+    right: 32px;
+    bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.social-buttons:hover {
+    transform: translateY(-3px);
+}
+
+.social-buttons a {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    background: #810100;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.social-buttons a:hover {
+    transform: translateY(-2px) scale(1.05);
+    background: #a80705;
+}
+
+.social-buttons a svg {
+    width: 20px;
+    height: 20px;
+}
+
+.buttons > button {
+    width: 150px;
+    background: #810100;
+    color: #fff;
     border: none;
     padding: 10px 20px;
+    margin-top: -60px;
     font-weight: bold;
     cursor: pointer;
-    clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
 }
 
-button:hover {
-    background: white;
-    color: #701d17;
+.buttons > button:hover {
+    background: #fff;
+    color: #810100;
 }

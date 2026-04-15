@@ -1,6 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "gatsby";
 import logo from "../images/logo.png";
+import face from "../images/tiger-face.webp"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faInstagram, faXTwitter } from "@fortawesome/free-brands-svg-icons";
+import { faPalette, faCartShopping } from "@fortawesome/free-solid-svg-icons";
 
 const Header = ({ onOpenFAQ }) => {
   const [scrolled, setScrolled] = useState(false);
@@ -43,21 +47,20 @@ const Header = ({ onOpenFAQ }) => {
         <div className={`logo-modal ${logoModalOpen ? "active" : ""}`}>
           <div className="logo-modal-content">
             <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column" }}>
-              {/* Header with hearts, line, and close button */}
+              {/* Header */}
               <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "20px", padding: "0 20px" }}>
-                <span style={{ fontSize: "32px" }}>❤️❤️</span>
-                <div style={{ flex: 1, height: "2px", background: "#fff" }}></div>
+                <div style={{ flex: 1, height: "2px", background: "#000" }}></div>
                 <button className="logo-modal-close" onClick={closeLogoModal}>✕</button>
               </div>
 
-              {/* Main content: Image on left, text/buttons on right */}
+              {/* Main */}
               <div style={{ display: "flex", gap: "40px", alignItems: "center", flex: 1, padding: "0 20px 20px" }}>
                 {/* Tiger Image */}
                 <div style={{ flex: "0 0 auto", maxWidth: "280px" }}>
-                  <img src={logo} alt="Tiger Logo" style={{ width: "100%", height: "auto" }} />
+                  <img src={face} alt="Tiger Face" style={{ width: "100%", height: "auto" }} />
                 </div>
 
-                {/* Right side: Text and buttons */}
+                {/* Right */}
                 <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "20px" }}>
                   {/* Text */}
                   <div>
@@ -69,37 +72,38 @@ const Header = ({ onOpenFAQ }) => {
                   <div style={{ display: "flex", gap: "16px" }}>
                     <a href="https://carrd.co" target="_blank" rel="noopener noreferrer" style={{ 
                       padding: "12px 24px", 
-                      border: "3px solid #701d17", 
-                      background: "transparent",
-                      color: "#00d4ff",
+                      background: "#fff",
+                      border: "3px solid #fff",
+                      color: "#810100",
                       textDecoration: "none",
                       fontWeight: "bold",
                       fontSize: "16px",
                       cursor: "pointer",
                       transition: "all 0.3s"
-                    }} onMouseOver={(e) => { e.target.style.background = "#701d17"; e.target.style.color = "#fff"; }} onMouseOut={(e) => { e.target.style.background = "transparent"; e.target.style.color = "#00d4ff"; }}>
+                    }} onMouseOver={(e) => { e.target.style.background = "#810100"; e.target.style.color = "#fff"; }} onMouseOut={(e) => { e.target.style.background = "#fff"; e.target.style.color = "#810100"; }}>
                       CARRD
                     </a>
                     <button onClick={() => { closeLogoModal(); if (onOpenFAQ) onOpenFAQ(); }} style={{ 
                       padding: "12px 24px", 
-                      border: "3px solid #fff", 
-                      background: "transparent",
-                      color: "#fff",
+                      background: "#fff",
+                      border: "3px solid #fff",
+                      color: "#810100",
+                      textDecoration: "none",
                       fontWeight: "bold",
                       fontSize: "16px",
                       cursor: "pointer",
                       transition: "all 0.3s"
-                    }} onMouseOver={(e) => { e.target.style.background = "#fff"; e.target.style.color = "#000"; }} onMouseOut={(e) => { e.target.style.background = "transparent"; e.target.style.color = "#fff"; }}>
+                    }} onMouseOver={(e) => { e.target.style.background = "#810100"; e.target.style.color = "#fff"; }} onMouseOut={(e) => { e.target.style.background = "#fff"; e.target.style.color = "#810100"; }}>
                       FAQ
                     </button>
                   </div>
 
                   {/* Social Icons */}
                   <div style={{ display: "flex", gap: "16px", marginTop: "12px" }}>
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram" style={{ width: "48px", height: "48px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px", background: "#701d17", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a01f1f"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#701d17"; }}>📷</a>
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" title="Twitter/X" style={{ width: "48px", height: "48px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px", background: "#701d17", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a01f1f"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#701d17"; }}>𝕏</a>
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub" style={{ width: "48px", height: "48px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px", background: "#701d17", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a01f1f"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#701d17"; }}>❤️</a>
-                    <a href="https://shop.com" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px", background: "#701d17", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a01f1f"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#701d17"; }}>🛒</a>
+                    <a href="https://www.instagram.com/koyasumi" target="_blank" rel="noopener noreferrer" title="Instagram" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faInstagram} /></a>
+                    <a href="https://x.com/koyasumi" target="_blank" rel="noopener noreferrer" title="X" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faXTwitter} /></a>
+                    <a href="https://vgen.co/koyasumi" target="_blank" rel="noopener noreferrer" title="VGen" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faPalette} /></a>
+                    <a href="https://koyasumiis.carrd.co" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faCartShopping} /></a>
                   </div>
                 </div>
               </div>

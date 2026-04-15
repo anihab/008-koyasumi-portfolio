@@ -8,8 +8,7 @@ const TipButton = () => {
 	return (
 		<button
 			onClick={() => {
-				// TODO: Add link to tipping website
-				console.log("Tip button clicked - add link to tipping service");
+				window.open("https://ko-fi.com/chisel", "_blank", "noopener,noreferrer");
 			}}
 			onMouseEnter={() => setIsHovered(true)}
 			onMouseLeave={() => setIsHovered(false)}
