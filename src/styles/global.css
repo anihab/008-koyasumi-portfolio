@@ -136,6 +136,12 @@ header {
   transform: scale(1.1);
 }
 
+@media (max-width: 768px) {
+  .logo-modal.active {
+    display: none !important;
+  }
+}
+
 /* --- Navigation --- */
 nav {
   display: flex;

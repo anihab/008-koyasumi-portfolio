@@ -151,3 +151,89 @@
     background: #fff;
     color: #810100;
 }
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+    .container {
+        height: fit-content;
+        padding: 6rem 1.5rem 3rem;
+        justify-content: flex-start;
+    }
+
+    .card {
+        width: 90%;
+        height: auto;
+        min-height: unset;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px 20px 32px;
+        overflow: visible;
+        gap: 16px;
+    }
+
+    .name {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: rotate(-8deg);
+        display: inline-block;
+        margin-bottom: 0;
+        align-self: flex-start;
+        order: 1;
+    }
+
+    .name:hover {
+        transform: rotate(-8deg);
+    }
+
+    .profile-img {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: min(260px, 100%);
+        flex: none;
+        margin: 0 auto;
+        order: 2;
+    }
+
+    .info {
+        margin-top: 0;
+        margin-left: 0;
+        max-width: 100%;
+        font-size: 14px;
+        order: 3;
+    }
+
+    .social-buttons {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        justify-content: flex-start;
+        padding: 10px 0;
+        flex-wrap: wrap;
+        margin-top: 0;
+        width: 100%;
+        order: 4;
+    }
+
+    .profile-actions {
+        width: 100%;
+        margin-top: 16px;
+    }
+
+    .tip-overlap {
+        transform: translateY(-24px);
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .buttons > button {
+        width: auto;
+        margin-top: -16px;
+    }
+}
