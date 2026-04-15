@@ -48,7 +48,7 @@ const Footer = () => {
           >
             <li>
               <a
-                href="mailto:hello@example.com"
+                href="mailto:koyasumiis@gmail.com"
                 style={{
                   color: "#999",
                   textDecoration: "none",
@@ -58,22 +58,7 @@ const Footer = () => {
                 onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
               >
-                hello@koyasumi.com
-              </a>
-            </li>
-            <li>
-              <a
-                href="tel:+1234567890"
-                style={{
-                  color: "#999",
-                  textDecoration: "none",
-                  fontSize: "0.9rem",
-                  transition: "color 0.3s ease",
-                }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
-              >
-                +1 (555) 123-4567
+                koyasumiis@gmail.com
               </a>
             </li>
           </ul>
@@ -105,7 +90,7 @@ const Footer = () => {
           >
             <li>
               <a
-                href="https://twitter.com"
+                href="https://x.com/koyasumii"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -122,7 +107,7 @@ const Footer = () => {
             </li>
             <li>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/koyasumi"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -135,23 +120,6 @@ const Footer = () => {
                 onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
               >
                 Instagram
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  color: "#999",
-                  textDecoration: "none",
-                  fontSize: "0.9rem",
-                  transition: "color 0.3s ease",
-                }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
-              >
-                LinkedIn
               </a>
             </li>
           </ul>
@@ -171,16 +139,23 @@ const Footer = () => {
           >
             Credits
           </h3>
-          <p
+          <a
+            href="https://github.com/anihab"
+            target="_blank"
+            rel="noopener noreferrer"
             style={{
               margin: "0",
               fontSize: "0.9rem",
               color: "#999",
               lineHeight: "1.6",
+              textDecoration: "none",
+              transition: "color 0.3s ease",
             }}
+            onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
+            onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
           >
-            Designed & developed with care. Built with Gatsby & Netlify CMS.
-          </p>
+            Developed by anisa.
+          </a>
         </div>
       </div>
 
@@ -212,30 +187,6 @@ const Footer = () => {
             fontSize: "0.85rem",
           }}
         >
-          <a
-            href="/privacy"
-            style={{
-              color: "#666",
-              textDecoration: "none",
-              transition: "color 0.3s ease",
-            }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "#666")}
-          >
-            Privacy
-          </a>
-          <a
-            href="/terms"
-            style={{
-              color: "#666",
-              textDecoration: "none",
-              transition: "color 0.3s ease",
-            }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "#666")}
-          >
-            Terms
-          </a>
         </div>
       </div>
     </footer>
