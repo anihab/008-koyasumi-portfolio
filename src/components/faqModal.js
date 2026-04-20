@@ -1,5 +1,16 @@
 import React, { useState } from "react";
 
+const URL_REGEX = /(https?:\/\/[^\s]+)/g;
+
+const renderWithLinks = (text) =>
+  text.split(URL_REGEX).map((part, i) =>
+    URL_REGEX.test(part) ? (
+      <a key={i} href={part} target="_blank" rel="noopener noreferrer">{part}</a>
+    ) : (
+      part
+    )
+  );
+
 const FAQModal = ({ isOpen, onClose }) => {
   const [messages, setMessages] = useState([
     {
@@ -23,7 +34,7 @@ const FAQModal = ({ isOpen, onClose }) => {
     {
       id: 4,
       time: "2:00 PM",
-      user: `i do not allow unauthorized republishing of my artwork.\nIf you get permission from me to reshare my art, please provide credit to where you found it and do not remove my watermark under any circumstances.\nunpermitted usage: \n♛ reposting on any platform\n♛ tracing, reproducing, ai-generation\n♛ commercial purposes`,
+      user: `i do not allow unauthorized republishing of my artwork.\nif you get permission from me to reshare my art, please provide credit to where you found it and do not remove my watermark under any circumstances.\nunpermitted usage: \n♛ reposting on any platform\n♛ tracing, reproducing, ai-generation\n♛ commercial purposes`,
       isUser: false,
     },
     {
@@ -129,7 +140,7 @@ const FAQModal = ({ isOpen, onClose }) => {
           {messages.map((msg) => (
             <div key={msg.id} className={`message ${msg.isUser ? "user" : "other"}`}>
               <span className="time">{msg.time}</span>
-              <div className="bubble">{msg.user}</div>
+              <div className="bubble">{renderWithLinks(msg.user)}</div>
             </div>
           ))}
         </div>

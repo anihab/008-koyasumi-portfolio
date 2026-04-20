@@ -99,8 +99,8 @@
 
 .social-buttons {
     position: absolute;
-    right: 32px;
-    bottom: 16px;
+    left: 150px;
+    bottom: 12px;
     display: flex;
     align-items: center;
     gap: 16px;

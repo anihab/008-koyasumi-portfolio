@@ -49,7 +49,7 @@ const Header = ({ onOpenFAQ }) => {
             <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column" }}>
               {/* Header */}
               <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "20px", padding: "0 20px" }}>
-                <div style={{ flex: 1, height: "2px", background: "#000" }}></div>
+                <div style={{ flex: 1, height: "2px", background: "#fff" }}></div>
                 <button className="logo-modal-close" onClick={closeLogoModal}>✕</button>
               </div>
 
@@ -70,7 +70,7 @@ const Header = ({ onOpenFAQ }) => {
 
                   {/* Buttons */}
                   <div style={{ display: "flex", gap: "16px" }}>
-                    <a href="https://carrd.co" target="_blank" rel="noopener noreferrer" style={{ 
+                    <a href="https://carrd.co/koyasumi" target="_blank" rel="noopener noreferrer" style={{ 
                       padding: "12px 24px", 
                       background: "#fff",
                       border: "3px solid #fff",
@@ -103,7 +103,7 @@ const Header = ({ onOpenFAQ }) => {
                     <a href="https://www.instagram.com/koyasumi" target="_blank" rel="noopener noreferrer" title="Instagram" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faInstagram} /></a>
                     <a href="https://x.com/koyasumi" target="_blank" rel="noopener noreferrer" title="X" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faXTwitter} /></a>
                     <a href="https://vgen.co/koyasumi" target="_blank" rel="noopener noreferrer" title="VGen" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faPalette} /></a>
-                    <a href="https://koyasumiis.carrd.co" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faCartShopping} /></a>
+                    <a href="https://koyasumi.carrd.co" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faCartShopping} /></a>
                   </div>
                 </div>
               </div>
@@ -131,7 +131,7 @@ const Header = ({ onOpenFAQ }) => {
           <Link to="/projects" onClick={() => setMenuOpen(false)}>PROJECTS</Link>
           <Link to="/concept" onClick={() => setMenuOpen(false)}>CONCEPT</Link>
           <Link to="/misc" onClick={() => setMenuOpen(false)}>OTHER</Link>
-          <Link to="/profile" onClick={() => setMenuOpen(false)}>PROFILE</Link>
+          <Link to="/profile" onClick={() => setMenuOpen(false)}>ABOUT</Link>
         </nav>
       </div>
     </header>

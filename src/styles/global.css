@@ -95,8 +95,8 @@ header {
   width: 60%;
   max-width: 600px;
   height: auto;
-  background: var(--maroon);
-  border: 3px solid #000;
+  background: var(--noir);
+  border: 3px solid var(--cotton);
   border-radius: 0;
   padding: 40px;
   z-index: 9999;
@@ -124,7 +124,7 @@ header {
   font-size: 32px;
   background: transparent;
   border: none;
-  color: #000;
+  color: var(--cotton);
   border-radius: 0;
   z-index: 10000;
   cursor: pointer;
@@ -571,21 +571,33 @@ nav a:hover {
   border-radius: 14px;
   max-width: 70%;
   word-wrap: break-word;
+  white-space: pre-wrap;
   border: 2px solid var(--noir);
   font-weight: 500;
   font-size: 14px;
+  box-shadow: 3px 0px 3px rgba(0, 0, 0, 0.75);
 }
 
 .message.user .bubble {
   border-bottom-right-radius: 4px;
-  background: #b2d8e6;
+  background: var(--noir);
   color: var(--cotton);
+}
+
+.message.user .bubble a {
+  color: #aad4ff;
+  text-decoration: underline;
 }
 
 .message.other .bubble {
   border-bottom-left-radius: 4px;
   background: var(--cotton);
   color: var(--noir);
+}
+
+.message.other .bubble a {
+  color: #810100;
+  text-decoration: underline;
 }
 
 .message.user .bubble::after {
@@ -595,7 +607,7 @@ nav a:hover {
   bottom: 6px;
   width: 12px;
   height: 12px;
-  background: #b2d8e6;
+  background: var(--noir);
   border-right: 2px solid var(--noir);
   border-bottom: 2px solid var(--noir);
   transform: rotate(-45deg);

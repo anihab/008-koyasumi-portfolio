@@ -56,7 +56,7 @@ const ProfilePage = () => {
             <a href="https://vgen.co/koyasumi" target="_blank" rel="noopener noreferrer" aria-label="VGen">
               <FontAwesomeIcon icon={faPalette} />
             </a>
-            <a href="https://www.inprnt.com/gallery/chisel/" target="_blank" rel="noopener noreferrer" aria-label="Shop">
+            <a href="https://www.inprnt.com/profile/chisel/" target="_blank" rel="noopener noreferrer" aria-label="Shop">
               <FontAwesomeIcon icon={faCartShopping} />
             </a>
           </div>
