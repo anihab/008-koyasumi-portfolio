@@ -6,8 +6,8 @@ const Footer = () => {
   return (
     <footer
       style={{
-        backgroundColor: "#0a0a0a",
-        borderTop: "1px solid #333",
+        backgroundColor: "var(--color-bg)",
+        borderTop: "1px solid var(--color-border)",
         padding: "3rem 2rem",
         marginTop: "4rem",
       }}
@@ -27,9 +27,9 @@ const Footer = () => {
           <h3
             style={{
               margin: "0 0 1rem 0",
-              fontSize: "0.9rem",
+              fontSize: "var(--text-sm)",
               fontWeight: "700",
-              color: "#810100",
+              color: "var(--color-accent-text)",
               textTransform: "uppercase",
               letterSpacing: "0.1em",
             }}
@@ -50,13 +50,13 @@ const Footer = () => {
               <a
                 href="mailto:koyasumiis@gmail.com"
                 style={{
-                  color: "#999",
+                  color: "var(--color-muted)",
                   textDecoration: "none",
-                  fontSize: "0.9rem",
+                  fontSize: "var(--text-sm)",
                   transition: "color 0.3s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "var(--color-accent-hover)")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "var(--color-muted)")}
               >
                 koyasumiis@gmail.com
               </a>
@@ -69,9 +69,9 @@ const Footer = () => {
           <h3
             style={{
               margin: "0 0 1rem 0",
-              fontSize: "0.9rem",
+              fontSize: "var(--text-sm)",
               fontWeight: "700",
-              color: "#810100",
+              color: "var(--color-accent-text)",
               textTransform: "uppercase",
               letterSpacing: "0.1em",
             }}
@@ -94,13 +94,13 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  color: "#999",
+                  color: "var(--color-muted)",
                   textDecoration: "none",
-                  fontSize: "0.9rem",
+                  fontSize: "var(--text-sm)",
                   transition: "color 0.3s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "var(--color-accent-hover)")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "var(--color-muted)")}
               >
                 Twitter / X
               </a>
@@ -111,13 +111,13 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  color: "#999",
+                  color: "var(--color-muted)",
                   textDecoration: "none",
-                  fontSize: "0.9rem",
+                  fontSize: "var(--text-sm)",
                   transition: "color 0.3s ease",
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-                onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
+                onMouseEnter={(e) => (e.currentTarget.style.color = "var(--color-accent-hover)")}
+                onMouseLeave={(e) => (e.currentTarget.style.color = "var(--color-muted)")}
               >
                 Instagram
               </a>
@@ -130,9 +130,9 @@ const Footer = () => {
           <h3
             style={{
               margin: "0 0 1rem 0",
-              fontSize: "0.9rem",
+              fontSize: "var(--text-sm)",
               fontWeight: "700",
-              color: "#810100",
+              color: "var(--color-accent-text)",
               textTransform: "uppercase",
               letterSpacing: "0.1em",
             }}
@@ -145,14 +145,14 @@ const Footer = () => {
             rel="noopener noreferrer"
             style={{
               margin: "0",
-              fontSize: "0.9rem",
-              color: "#999",
+              fontSize: "var(--text-sm)",
+              color: "var(--color-muted)",
               lineHeight: "1.6",
               textDecoration: "none",
               transition: "color 0.3s ease",
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "#810100")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "#999")}
+            onMouseEnter={(e) => (e.currentTarget.style.color = "var(--color-accent-hover)")}
+            onMouseLeave={(e) => (e.currentTarget.style.color = "var(--color-muted)")}
           >
             Developed by anisa.
           </a>
@@ -162,7 +162,7 @@ const Footer = () => {
       {/* Bottom bar */}
       <div
         style={{
-          borderTop: "1px solid #333",
+          borderTop: "1px solid var(--color-border)",
           paddingTop: "2rem",
           display: "flex",
           justifyContent: "space-between",
@@ -174,8 +174,8 @@ const Footer = () => {
         <p
           style={{
             margin: "0",
-            fontSize: "0.85rem",
-            color: "#666",
+            fontSize: "var(--text-xs)",
+            color: "var(--color-muted)",
           }}
         >
           © {currentYear} Koyasumi. All rights reserved.
@@ -184,7 +184,7 @@ const Footer = () => {
           style={{
             display: "flex",
             gap: "2rem",
-            fontSize: "0.85rem",
+            fontSize: "var(--text-xs)",
           }}
         >
         </div>

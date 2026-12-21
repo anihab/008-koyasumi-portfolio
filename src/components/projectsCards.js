@@ -123,7 +123,7 @@ const ProjectsCards = () => {
 							}}
 							className="pdf-overlay"
 						>
-							<span style={{ fontSize: "1.2rem", color: "#fff", fontWeight: "bold" }}>
+							<span style={{ fontSize: "var(--text-base)", color: "var(--color-text)", fontWeight: "bold" }}>
 								Click to open PDF
 							</span>
 						</div>
@@ -133,7 +133,7 @@ const ProjectsCards = () => {
 			case "video":
 				return (
 					<video
-						style={{ width: "100%", height: "100%", objectFit: "cover", backgroundColor: "#000" }}
+						style={{ width: "100%", height: "100%", objectFit: "cover", backgroundColor: "var(--color-black)" }}
 						controls
 						preload="metadata"
 						poster={media.poster}
@@ -174,7 +174,7 @@ const ProjectsCards = () => {
 									[isEven ? "right" : "left"]: "-150px",
 									width: "800px",
 									height: "600px",
-									background: "#810100",
+									background: "var(--color-accent)",
 									clipPath: isEven ? "polygon(30% 0%, 100% 0%, 100% 100%, 0% 70%)" : "polygon(0% 0%, 70% 0%, 100% 70%, 0% 100%)",
 									zIndex: 0,
 									opacity: 0.12,
@@ -200,9 +200,9 @@ const ProjectsCards = () => {
 											position: "relative",
 											height: "500px",
 											overflow: "hidden",
-											border: "4px solid #810100",
+											border: "1px solid var(--color-border)",
 											cursor: "pointer",
-											backgroundColor: "#000",
+											backgroundColor: "var(--color-black)",
 											transition: "transform 0.3s ease",
 										}}
 										onMouseEnter={(e) => {
@@ -229,7 +229,7 @@ const ProjectsCards = () => {
 											}}
 											className="project-overlay"
 										>
-											<span style={{ color: "#fff", fontSize: "1.1rem", fontWeight: "bold" }}>
+											<span style={{ color: "var(--color-text)", fontSize: "var(--text-base)", fontWeight: "bold" }}>
 												Click to see more
 											</span>
 										</div>
@@ -247,9 +247,9 @@ const ProjectsCards = () => {
 										<h2
 											style={{
 												margin: "0 0 1.5rem 0",
-												fontSize: "2.8rem",
+												fontSize: "var(--text-display)",
 												fontWeight: "900",
-												color: "#edebdd",
+												color: "var(--color-text)",
 												textTransform: "uppercase",
 												letterSpacing: "0.15em",
 												lineHeight: "1.1",
@@ -263,7 +263,7 @@ const ProjectsCards = () => {
 										<div
 											style={{
 												paddingLeft: "1rem",
-												borderLeft: "4px solid #810100",
+												borderLeft: "2px solid var(--color-accent)",
 												paddingTop: "1rem",
 												paddingBottom: "1rem",
 											}}
@@ -271,8 +271,8 @@ const ProjectsCards = () => {
 											<p
 												style={{
 													margin: "0",
-													fontSize: "0.95rem",
-													color: "#edebdd",
+													fontSize: "var(--text-sm)",
+													color: "var(--color-text)",
 													lineHeight: "1.8",
 												}}
 											>
@@ -290,8 +290,8 @@ const ProjectsCards = () => {
 											style={{
 												display: "inline-block",
 												padding: "12px 24px",
-												backgroundColor: "#810100",
-												color: "#edebdd",
+												backgroundColor: "var(--color-accent)",
+												color: "var(--color-text)",
 												textDecoration: "none",
 												fontWeight: "bold",
 												textTransform: "uppercase",
@@ -300,10 +300,10 @@ const ProjectsCards = () => {
 												width: "fit-content",
 											}}
 											onMouseEnter={(e) => {
-												e.currentTarget.style.backgroundColor = "#863000";
+												e.currentTarget.style.backgroundColor = "var(--color-accent-hover)";
 											}}
 											onMouseLeave={(e) => {
-												e.currentTarget.style.backgroundColor = "#810100";
+												e.currentTarget.style.backgroundColor = "var(--color-accent)";
 											}}
 										>
 											View Video →
@@ -322,7 +322,7 @@ const ProjectsCards = () => {
 					style={{
 						position: "fixed",
 						inset: 0,
-						backgroundColor: "rgba(0, 0, 0, 0.95)",
+						backgroundColor: "rgba(0, 0, 0, 0.9)",
 						display: "flex",
 						alignItems: "center",
 						justifyContent: "center",
@@ -333,13 +333,13 @@ const ProjectsCards = () => {
 				>
 					<div
 						style={{
-							backgroundColor: "#000",
+							backgroundColor: "var(--color-surface)",
 							maxWidth: "1000px",
 							maxHeight: "90vh",
 							overflowY: "auto",
 							padding: "3rem",
 							position: "relative",
-							border: "2px solid #863000",
+							border: "1px solid var(--color-border)",
 						}}
 						onClick={(e) => e.stopPropagation()}
 					>
@@ -352,8 +352,8 @@ const ProjectsCards = () => {
 								right: "1.5rem",
 								background: "transparent",
 								border: "none",
-								fontSize: "2rem",
-								color: "#863000",
+								fontSize: "var(--text-xl)",
+								color: "var(--color-accent-text)",
 								cursor: "pointer",
 								width: "40px",
 								height: "40px",
@@ -373,9 +373,9 @@ const ProjectsCards = () => {
 							<h2
 								style={{
 									margin: "0 0 1rem 0",
-									fontSize: "2.5rem",
+									fontSize: "var(--text-display)",
 									fontWeight: "900",
-									color: "#fff",
+									color: "var(--color-text)",
 									textTransform: "uppercase",
 									letterSpacing: "0.15em",
 								}}
@@ -390,8 +390,8 @@ const ProjectsCards = () => {
 								marginBottom: "2rem",
 								height: "400px",
 								overflow: "hidden",
-								border: "2px solid #863000",
-								backgroundColor: "#000",
+								border: "1px solid var(--color-border)",
+								backgroundColor: "var(--color-black)",
 							}}
 						>
 							<div style={{ width: "100%", height: "100%" }}>
@@ -405,9 +405,9 @@ const ProjectsCards = () => {
 								<h3
 									style={{
 										margin: "0 0 1rem 0",
-										fontSize: "1.1rem",
+										fontSize: "var(--text-base)",
 										fontWeight: "700",
-										color: "#810100",
+										color: "var(--color-accent-text)",
 										textTransform: "uppercase",
 										letterSpacing: "0.1em",
 									}}
@@ -417,8 +417,8 @@ const ProjectsCards = () => {
 								<p
 									style={{
 										margin: "0",
-										fontSize: "1rem",
-										color: "#ddd",
+										fontSize: "var(--text-base)",
+										color: "var(--color-muted)",
 										lineHeight: "1.9",
 										whiteSpace: "pre-wrap",
 									}}
@@ -430,7 +430,7 @@ const ProjectsCards = () => {
 
 						{/* Video link */}
 						{selectedProject.frontmatter.videoLink && (
-							<div style={{ marginTop: "2rem", paddingTop: "2rem", borderTop: "1px solid #444" }}>
+							<div style={{ marginTop: "2rem", paddingTop: "2rem", borderTop: "1px solid var(--color-border)" }}>
 								<a
 									href={selectedProject.frontmatter.videoLink}
 									target="_blank"
@@ -438,20 +438,20 @@ const ProjectsCards = () => {
 									style={{
 										display: "inline-block",
 										padding: "14px 32px",
-										backgroundColor: "#701d17",
-										color: "#fff",
+										backgroundColor: "var(--color-accent)",
+										color: "var(--color-text)",
 										textDecoration: "none",
 										fontWeight: "bold",
 										textTransform: "uppercase",
 										letterSpacing: "0.1em",
-										fontSize: "1rem",
+										fontSize: "var(--text-base)",
 										transition: "all 0.3s ease",
 									}}
 									onMouseEnter={(e) => {
-										e.currentTarget.style.backgroundColor = "#a01d15";
+										e.currentTarget.style.backgroundColor = "var(--color-accent-hover)";
 									}}
 									onMouseLeave={(e) => {
-										e.currentTarget.style.backgroundColor = "#701d17";
+										e.currentTarget.style.backgroundColor = "var(--color-accent)";
 									}}
 								>
 									Watch Full Video →

@@ -1,18 +1,37 @@
 :root {
-  --noir: #1b1717;
-  --cotton: #fff;
+  --color-bg: #171414;
+  --color-surface: #211c1b;
+  --color-text: #f2efeb;
+  --color-muted: #aaa19d;
+  --color-accent: #ae0c00;
+  --color-border: #393231;
   --color-black: #000;
-  
-  --cherry-red: #863000;
-  --maroon: #810100;
+
+  --font-body: serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 2rem;
+  --text-display: clamp(2rem, 4vw, 2.8rem);
 }
 
 body {
-	background: var(--noir);
+	background: var(--color-bg);
+	color: var(--color-text);
+	font-family: var(--font-body);
+	font-size: var(--text-base);
+	line-height: 1.6;
 	position: relative;
 	box-sizing: border-box;
 	-webkit-text-size-adjust: none;
 	-webkit-overflow-scrolling: touch;
+}
+
+.site-main {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
 }
 
 /* ========== HEADER STYLES ========== */
@@ -95,12 +114,12 @@ header {
   width: 60%;
   max-width: 600px;
   height: auto;
-  background: var(--noir);
-  border: 3px solid var(--cotton);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 0;
   padding: 40px;
   z-index: 9999;
-  color: var(--cotton);
+  color: var(--color-text);
 }
 
 .logo-modal img {
@@ -121,10 +140,10 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 32px;
+  font-size: var(--text-xl);
   background: transparent;
   border: none;
-  color: var(--cotton);
+  color: var(--color-text);
   border-radius: 0;
   z-index: 10000;
   cursor: pointer;
@@ -148,7 +167,7 @@ nav {
   justify-content: center;
   gap: 1.5rem;
   font-weight: 600;
-  color: var(--cotton);
+  color: var(--color-text);
   letter-spacing: 0.05em;
 }
 
@@ -166,7 +185,7 @@ nav a::after {
   bottom: -4px;
   width: 100%;
   height: 1px;
-  background: var(--cotton);
+  background: var(--color-text);
   transform: scaleX(0);
   transition: transform 0.3s ease;
   transform-origin: right;
@@ -180,6 +199,11 @@ nav a:hover::after {
 nav a:hover {
   opacity: 0.8;
   transform: translateY(-1px);
+}
+
+.main-nav a.active::after {
+  transform: scaleX(1);
+  opacity: 0.65;
 }
 
 /* --- Hamburger Button --- */
@@ -208,7 +232,7 @@ nav a:hover {
   display: block;
   height: 2px;
   width: 24px;
-  background:  var(--cotton);
+  background: var(--color-text);
   border-radius: 2px;
   transition: all 0.3s ease;
 }
@@ -259,7 +283,7 @@ nav a:hover {
     width: 100%;
     text-align: center;
     animation: fadeIn 0.4s ease forwards;
-    font-size: 1.05rem;
+    font-size: var(--text-base);
   }
 
   @keyframes fadeIn {
@@ -304,7 +328,7 @@ nav a:hover {
 }
 
 .item:hover {
-    border-color: var(--maroon);
+    border-color: var(--color-accent);
 }
 
 .item img {
@@ -324,8 +348,8 @@ nav a:hover {
     justify-content: center;
     align-items: center;
     padding: 1rem;
-    font-size: 1.1rem;
-    color: var(--cotton);
+    font-size: var(--text-base);
+    color: var(--color-text);
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
     font-weight: 600;
     text-transform: uppercase;
@@ -380,7 +404,7 @@ nav a:hover {
   max-width: 420px;
   border-radius: 8px;
   padding: 1rem 1.2rem;
-  color: var(--cotton);
+  color: var(--color-text);
   z-index: 1000;
 }
 
@@ -393,11 +417,11 @@ nav a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2rem;
+  font-size: var(--text-xl);
   line-height: 1;
   background: none;
   border: none;
-  color: var(--cotton);
+  color: var(--color-text);
   cursor: pointer;
   z-index: 10005;
   transition: transform .18s ease, background .18s ease;
@@ -418,20 +442,85 @@ nav a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
+  font-size: var(--text-lg);
   background: none;
   border: none;
-  color: var(--cotton);
+  color: var(--color-text);
   border-radius: 50%;
   z-index: 10006;
   cursor: pointer;
   box-shadow: 0 6px 18px rgba(0,0,0,0.6);
 }
-.lightbox-close:hover { background: var(--cotton); color: var(--color-black); transform: scale(1.03); }
+.lightbox-close:hover { background: var(--color-text); color: var(--color-black); transform: scale(1.03); }
 
 /* ensure buttons are clickable (no pointer-events lost) */
 .lightbox-nav, .lightbox-close { pointer-events: auto; }
 
+/* ========== COMICS ========== */
+.comic-reader {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  color: var(--color-text);
+}
+
+.comic-title {
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.comic-page {
+  margin: 0;
+}
+
+.comic-page-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.comic-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.comic-page figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.comic-lightbox .comic-lightbox-content {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+.comic-lightbox .comic-lightbox-content img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 0;
+}
+
+@media (min-width: 700px) {
+  .comic-reader {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .comic-reader {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
 /* ========== FILTER BAR ========== */
 .filter-bar {
     display: flex;
@@ -442,8 +531,8 @@ nav a:hover {
 }
 
 .filter-bar button {
-    background: var(--cherry-red);
-    color: var(--cotton);
+    background: var(--color-accent);
+    color: var(--color-text);
     border: none;
     padding: 10px 20px;
     font-weight: bold;
@@ -455,8 +544,8 @@ nav a:hover {
 
 .filter-bar button:hover,
 .filter-bar button.active {
-    background: var(--cotton);
-    color: var(--cherry-red);
+    background: var(--color-text);
+    color: var(--color-accent);
 }
 
 /* ========== MOBILE ========== */
@@ -484,8 +573,8 @@ nav a:hover {
   width: 90%;
   max-width: 500px;
   height: 600px;
-  background: var(--maroon);
-  border: 4px solid var(--noir);
+  background: var(--color-accent);
+  border: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
@@ -495,20 +584,20 @@ nav a:hover {
   position: absolute;
   top: 10px;
   right: 10px;
-  background: var(--cotton);
-  border: 2px solid var(--noir);
+  background: var(--color-text);
+  border: 1px solid var(--color-border);
   width: 30px;
   height: 30px;
-  font-size: 20px;
+  font-size: var(--text-lg);
   cursor: pointer;
   z-index: 10000;
   border-radius: 50%;
 }
 
 .faq-header {
-  background: var(--cotton);
+  background: var(--color-text);
   padding: 15px 20px;
-  border-bottom: 3px solid var(--noir);
+  border-bottom: 1px solid var(--color-border);
   display: flex;
   align-items: center;
   gap: 10px;
@@ -522,15 +611,15 @@ nav a:hover {
 }
 
 .faq-number {
-  font-size: 16px;
-  color: var(--noir);
+  font-size: var(--text-base);
+  color: var(--color-bg);
 }
 
 .faq-label {
-  background: var(--noir);
-  color: var(--cotton);
+  background: var(--color-bg);
+  color: var(--color-text);
   padding: 4px 8px;
-  font-size: 14px;
+  font-size: var(--text-sm);
   font-weight: bold;
 }
 
@@ -541,7 +630,7 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  background: var(--maroon);
+  background: var(--color-accent);
 }
 
 .message {
@@ -559,8 +648,8 @@ nav a:hover {
 }
 
 .time {
-  font-size: 10px;
-  color: var(--noir);
+  font-size: var(--text-xs);
+  color: var(--color-bg);
   font-weight: bold;
   white-space: nowrap;
 }
@@ -572,31 +661,31 @@ nav a:hover {
   max-width: 70%;
   word-wrap: break-word;
   white-space: pre-wrap;
-  border: 2px solid var(--noir);
+  border: 1px solid var(--color-border);
   font-weight: 500;
-  font-size: 14px;
+  font-size: var(--text-sm);
   box-shadow: 3px 0px 3px rgba(0, 0, 0, 0.75);
 }
 
 .message.user .bubble {
   border-bottom-right-radius: 4px;
-  background: var(--noir);
-  color: var(--cotton);
+  background: var(--color-bg);
+  color: var(--color-text);
 }
 
 .message.user .bubble a {
-  color: #aad4ff;
+  color: var(--color-accent);
   text-decoration: underline;
 }
 
 .message.other .bubble {
   border-bottom-left-radius: 4px;
-  background: var(--cotton);
-  color: var(--noir);
+  background: var(--color-text);
+  color: var(--color-bg);
 }
 
 .message.other .bubble a {
-  color: #810100;
+  color: var(--color-accent);
   text-decoration: underline;
 }
 
@@ -607,9 +696,9 @@ nav a:hover {
   bottom: 6px;
   width: 12px;
   height: 12px;
-  background: var(--noir);
-  border-right: 2px solid var(--noir);
-  border-bottom: 2px solid var(--noir);
+  background: var(--color-bg);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
   transform: rotate(-45deg);
 }
 
@@ -620,8 +709,8 @@ nav a:hover {
   bottom: 6px;
   width: 12px;
   height: 12px;
-  background: var(--cotton);
-  border-left: 2px solid var(--noir);
-  border-bottom: 2px solid var(--noir);
+  background: var(--color-text);
+  border-left: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
   transform: rotate(45deg);
 }

@@ -4,12 +4,12 @@ import Footer from "../components/footer";
 
 const NotFoundPage = () => {
   return (
-    <main style={{ backgroundColor: "#0a0a0a", minHeight: "100vh", color: "#fff" }}>
+    <main className="site-main">
       <Header />
       <section style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "80vh" }}>
         <div style={{ textAlign: "center" }}>
-          <h1 style={{ fontSize: "3rem", marginBottom: "1rem" }}>404</h1>
-          <p style={{ fontSize: "1.2rem", opacity: 0.7 }}>Page not found</p>
+          <h1 style={{ fontSize: "var(--text-display)", marginBottom: "1rem" }}>404</h1>
+          <p style={{ fontSize: "var(--text-lg)", color: "var(--color-muted)" }}>Page not found</p>
         </div>
       </section>
       <Footer />

@@ -49,7 +49,7 @@ const Header = ({ onOpenFAQ }) => {
             <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column" }}>
               {/* Header */}
               <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "20px", padding: "0 20px" }}>
-                <div style={{ flex: 1, height: "2px", background: "#fff" }}></div>
+                <div style={{ flex: 1, height: "2px", background: "var(--color-text)" }}></div>
                 <button className="logo-modal-close" onClick={closeLogoModal}>✕</button>
               </div>
 
@@ -64,46 +64,46 @@ const Header = ({ onOpenFAQ }) => {
                 <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "20px" }}>
                   {/* Text */}
                   <div>
-                    <h2 style={{ margin: "0 0 8px 0", fontSize: "24px", fontWeight: "bold" }}>hi im chisel :)</h2>
-                    <p style={{ margin: 0, fontSize: "16px" }}>check out my other links!</p>
+                    <h2 style={{ margin: "0 0 8px 0", fontSize: "var(--text-lg)", fontWeight: "bold" }}>hi im chisel :)</h2>
+                    <p style={{ margin: 0, fontSize: "var(--text-base)" }}>check out my other links!</p>
                   </div>
 
                   {/* Buttons */}
                   <div style={{ display: "flex", gap: "16px" }}>
                     <a href="https://carrd.co/koyasumi" target="_blank" rel="noopener noreferrer" style={{ 
                       padding: "12px 24px", 
-                      background: "#fff",
-                      border: "3px solid #fff",
-                      color: "#810100",
+                      background: "var(--color-text)",
+                      border: "1px solid var(--color-border)",
+                      color: "var(--color-accent)",
                       textDecoration: "none",
                       fontWeight: "bold",
-                      fontSize: "16px",
+                      fontSize: "var(--text-base)",
                       cursor: "pointer",
                       transition: "all 0.3s"
-                    }} onMouseOver={(e) => { e.target.style.background = "#810100"; e.target.style.color = "#fff"; }} onMouseOut={(e) => { e.target.style.background = "#fff"; e.target.style.color = "#810100"; }}>
+                    }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent)"; e.currentTarget.style.color = "var(--color-text)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-text)"; e.currentTarget.style.color = "var(--color-accent)"; }}>
                       CARRD
                     </a>
                     <button onClick={() => { closeLogoModal(); if (onOpenFAQ) onOpenFAQ(); }} style={{ 
                       padding: "12px 24px", 
-                      background: "#fff",
-                      border: "3px solid #fff",
-                      color: "#810100",
+                      background: "var(--color-text)",
+                      border: "1px solid var(--color-border)",
+                      color: "var(--color-accent)",
                       textDecoration: "none",
                       fontWeight: "bold",
-                      fontSize: "16px",
+                      fontSize: "var(--text-base)",
                       cursor: "pointer",
                       transition: "all 0.3s"
-                    }} onMouseOver={(e) => { e.target.style.background = "#810100"; e.target.style.color = "#fff"; }} onMouseOut={(e) => { e.target.style.background = "#fff"; e.target.style.color = "#810100"; }}>
+                    }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent)"; e.currentTarget.style.color = "var(--color-text)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-text)"; e.currentTarget.style.color = "var(--color-accent)"; }}>
                       FAQ
                     </button>
                   </div>
 
                   {/* Social Icons */}
                   <div style={{ display: "flex", gap: "16px", marginTop: "12px" }}>
-                    <a href="https://www.instagram.com/koyasumi" target="_blank" rel="noopener noreferrer" title="Instagram" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faInstagram} /></a>
-                    <a href="https://x.com/koyasumi" target="_blank" rel="noopener noreferrer" title="X" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faXTwitter} /></a>
-                    <a href="https://vgen.co/koyasumi" target="_blank" rel="noopener noreferrer" title="VGen" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faPalette} /></a>
-                    <a href="https://koyasumi.carrd.co" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", background: "#810100", color: "#fff", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "#a80705"; }} onMouseOut={(e) => { e.currentTarget.style.background = "#810100"; }}><FontAwesomeIcon icon={faCartShopping} /></a>
+                    <a href="https://www.instagram.com/koyasumi" target="_blank" rel="noopener noreferrer" title="Instagram" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "var(--text-lg)", background: "var(--color-accent)", color: "var(--color-text)", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent-hover)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-accent)"; }}><FontAwesomeIcon icon={faInstagram} /></a>
+                    <a href="https://x.com/koyasumi" target="_blank" rel="noopener noreferrer" title="X" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "var(--text-lg)", background: "var(--color-accent)", color: "var(--color-text)", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent-hover)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-accent)"; }}><FontAwesomeIcon icon={faXTwitter} /></a>
+                    <a href="https://vgen.co/koyasumi" target="_blank" rel="noopener noreferrer" title="VGen" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "var(--text-lg)", background: "var(--color-accent)", color: "var(--color-text)", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent-hover)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-accent)"; }}><FontAwesomeIcon icon={faPalette} /></a>
+                    <a href="https://koyasumi.carrd.co" target="_blank" rel="noopener noreferrer" title="Shop" style={{ width: "48px", height: "48px", borderRadius: "999px", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "var(--text-lg)", background: "var(--color-accent)", color: "var(--color-text)", textDecoration: "none", transition: "all 0.3s" }} onMouseOver={(e) => { e.currentTarget.style.background = "var(--color-accent-hover)"; }} onMouseOut={(e) => { e.currentTarget.style.background = "var(--color-accent)"; }}><FontAwesomeIcon icon={faCartShopping} /></a>
                   </div>
                 </div>
               </div>
@@ -126,11 +126,11 @@ const Header = ({ onOpenFAQ }) => {
         </button>
 
         {/* Navigation */}
-        <nav id="main-nav" className={`${menuOpen ? "open" : ""}`}>
-          <Link to="/" onClick={() => setMenuOpen(false)}>ILLUSTRATION</Link>
-          <Link to="/storyboards" onClick={() => setMenuOpen(false)}>STORYBOARDS</Link>
-          <Link to="/comics" onClick={() => setMenuOpen(false)}>COMICS</Link>
-          <Link to="/profile" onClick={() => setMenuOpen(false)}>ABOUT</Link>
+        <nav id="main-nav" className={`main-nav ${menuOpen ? "open" : ""}`}>
+          <Link to="/" activeClassName="active" onClick={() => setMenuOpen(false)}>ILLUSTRATION</Link>
+          <Link to="/storyboards" activeClassName="active" onClick={() => setMenuOpen(false)}>STORYBOARDS</Link>
+          <Link to="/comics" activeClassName="active" onClick={() => setMenuOpen(false)}>COMICS</Link>
+          <Link to="/profile" activeClassName="active" onClick={() => setMenuOpen(false)}>ABOUT</Link>
         </nav>
       </div>
     </header>

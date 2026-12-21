@@ -69,16 +69,16 @@ const MiscCategories = () => {
 									position: "relative",
 									height: "300px",
 									overflow: "hidden",
-									border: "2px solid #444",
-									backgroundColor: "#000",
+									border: "1px solid var(--color-border)",
+									backgroundColor: "var(--color-black)",
 									borderRadius: "4px",
 									transition: "border-color 0.3s ease",
 								}}
 								onMouseEnter={(e) => {
-									e.currentTarget.style.borderColor = "#810100";
+									e.currentTarget.style.borderColor = "var(--color-accent)";
 								}}
 								onMouseLeave={(e) => {
-									e.currentTarget.style.borderColor = "#444";
+									e.currentTarget.style.borderColor = "var(--color-border)";
 								}}
 							>
 								<img
@@ -105,9 +105,9 @@ const MiscCategories = () => {
 										justifyContent: "center",
 										width: "100%",
 										height: "100%",
-										backgroundColor: "#1a1a1a",
-										color: "#666",
-										fontSize: "0.9rem",
+										backgroundColor: "var(--color-surface)",
+										color: "var(--color-muted)",
+										fontSize: "var(--text-sm)",
 									}}
 								>
 									{category.title} Image
@@ -119,9 +119,9 @@ const MiscCategories = () => {
 								<h3
 									style={{
 										margin: "0 0 0.5rem 0",
-										fontSize: "1.5rem",
+										fontSize: "var(--text-lg)",
 										fontWeight: "900",
-										color: "#863000",
+										color: "var(--color-accent-text)",
 										textTransform: "uppercase",
 										letterSpacing: "0.1em",
 									}}

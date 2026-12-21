@@ -10,9 +10,9 @@
     position: relative;
     width: 700px;
     height: 350px;
-    color: #fff;
+    color: var(--color-text);
     padding: 20px;
-    border: 6px solid #810100;
+    border: 1px solid var(--color-border);
 }
 
 .header {
@@ -22,14 +22,14 @@
 }
 
 .kanji {
-    background: #810100;
+    background: var(--color-accent);
     padding: 10px;
-    font-size: 24px;
+    font-size: var(--text-lg);
     font-weight: bold;
 }
 
 .title {
-    font-size: 20px;
+    font-size: var(--text-base);
 }
 
 .profile-img {
@@ -60,12 +60,12 @@
 }
 
 .name .small {
-    font-size: 14px;
+    font-size: var(--text-sm);
     display: block;
 }
 
 .name .big {
-    font-size: 40px;
+    font-size: var(--text-display);
     font-weight: bold;
 }
 
@@ -74,7 +74,7 @@
     margin-top: 2rem;
     margin-left: 1rem;
     max-width: 410px;
-    font-size: 16px;
+    font-size: var(--text-base);
     line-height: 1.5;
 }
 
@@ -116,10 +116,10 @@
     width: 44px;
     height: 44px;
     border-radius: 999px;
-    background: #810100;
-    color: #fff;
+    background: var(--color-accent);
+    color: var(--color-text);
     text-decoration: none;
-    font-size: 20px;
+    font-size: var(--text-base);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -128,7 +128,7 @@
 
 .social-buttons a:hover {
     transform: translateY(-2px) scale(1.05);
-    background: #a80705;
+    background: var(--color-accent-hover);
 }
 
 .social-buttons a svg {
@@ -138,8 +138,8 @@
 
 .buttons > button {
     width: 150px;
-    background: #810100;
-    color: #fff;
+    background: var(--color-accent);
+    color: var(--color-text);
     border: none;
     padding: 10px 20px;
     margin-top: -60px;
@@ -148,8 +148,8 @@
 }
 
 .buttons > button:hover {
-    background: #fff;
-    color: #810100;
+    background: var(--color-text);
+    color: var(--color-accent);
 }
 
 /* ========== MOBILE ========== */
@@ -201,7 +201,7 @@
         margin-top: 0;
         margin-left: 0;
         max-width: 100%;
-        font-size: 14px;
+        font-size: var(--text-sm);
         order: 3;
     }
 

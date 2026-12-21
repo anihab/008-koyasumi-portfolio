@@ -5,7 +5,7 @@ import Footer from "../components/footer";
 
 const IndexPage = () => {
   return (
-    <main style={{ backgroundColor: "#0a0a0a", minHeight: "200vh", color: "#fff" }}>
+    <main className="site-main" style={{ minHeight: "200vh" }}>
       <Header />
 
       <section>

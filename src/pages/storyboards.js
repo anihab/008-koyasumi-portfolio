@@ -5,7 +5,7 @@ import Footer from "../components/footer";
 
 const StoryboardsPage = () => {
   return (
-    <main style={{ backgroundColor: "#0a0a0a", minHeight: "100vh", color: "#fff" }}>
+    <main className="site-main">
       <Header />
 
       <section>
