@@ -27,13 +27,13 @@ collections:
       - { label: "Alt Text", name: "alt", widget: "string", required: false }
       - { label: "Description", name: "description", widget: "text", required: false }
 
-  - name: "projects"
-    label: "Projects"
-    folder: "content/projects"
+  - name: "storyboards"
+    label: "Storyboards"
+    folder: "content/storyboard"
     create: true
     slug: "{{slug}}"
-    media_folder: "/static/media/projects"
-    public_folder: "/media/projects"
+    media_folder: "/static/media/storyboard"
+    public_folder: "/media/storyboard"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - label: "Media"

@@ -128,9 +128,8 @@ const Header = ({ onOpenFAQ }) => {
         {/* Navigation */}
         <nav id="main-nav" className={`${menuOpen ? "open" : ""}`}>
           <Link to="/" onClick={() => setMenuOpen(false)}>ILLUSTRATION</Link>
-          <Link to="/projects" onClick={() => setMenuOpen(false)}>PROJECTS</Link>
-          <Link to="/concept" onClick={() => setMenuOpen(false)}>CONCEPT</Link>
-          <Link to="/misc" onClick={() => setMenuOpen(false)}>OTHER</Link>
+          <Link to="/storyboards" onClick={() => setMenuOpen(false)}>STORYBOARDS</Link>
+          <Link to="/comics" onClick={() => setMenuOpen(false)}>COMICS</Link>
           <Link to="/profile" onClick={() => setMenuOpen(false)}>ABOUT</Link>
         </nav>
       </div>

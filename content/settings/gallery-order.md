@@ -35,4 +35,8 @@ orderImages:
   - /images/illustrations/2024channie.jpg
   - /images/illustrations/2025minho.png
   - /images/illustrations/2025poolday.png
+  - /images/illustrations/2025cycleofviolencerender.png
+  - /images/illustrations/2026deadmanrunning.png
+  - /images/illustrations/2026girlsneverdie.jpg
+  - /images/illustrations/2026jotto.png
 ---
